@@ -1,0 +1,2699 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+  <link rel="icon" type="image/png" href="./durra-logo-512.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تدريبات نافس – دُرّة السجلات | تدريب تفاعلي مجاني للثالث والسادس الابتدائي والثالث المتوسط</title>
+  <meta name="description" content="تدريبات نافس – دُرّة السجلات | تدريب تفاعلي مجاني للثالث والسادس الابتدائي والثالث المتوسط">
+  <meta property="og:title" content="تدريبات نافس – دُرّة السجلات | تدريب تفاعلي مجاني للثالث والسادس الابتدائي والثالث المتوسط">
+  <meta property="og:description" content="تدريبات نافس – دُرّة السجلات | تدريب تفاعلي مجاني للثالث والسادس الابتدائي والثالث المتوسط">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://durrat-sijillat.github.io/nafes-training/">
+  <meta property="og:image" content="https://durrat-sijillat.github.io/nafes-training/og-nafes-training.jpg?v=3">
+  <meta property="og:image:secure_url" content="https://durrat-sijillat.github.io/nafes-training/og-nafes-training.jpg?v=3">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="تدريبات نافس – دُرّة السجلات | تدريب تفاعلي مجاني للثالث والسادس الابتدائي والثالث المتوسط">
+  <meta name="twitter:description" content="تدريبات نافس – دُرّة السجلات | تدريب تفاعلي مجاني للثالث والسادس الابتدائي والثالث المتوسط">
+  <meta name="twitter:image" content="https://durrat-sijillat.github.io/nafes-training/og-nafes-training.jpg?v=3">
+
+  <!-- الخطوط العربية: Amiri للعناوين و Tajawal للنصوص الواضحة -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+
+  <!-- مكتبة Tailwind CSS للتنسيق المتجاوب -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#14284B',
+              dark: '#0C1A33',
+              light: '#1E3A6A',
+            },
+            gold: {
+              DEFAULT: '#C5A059',
+              bright: '#E5C47B',
+              pale: '#F3EAD5',
+            },
+            ivory: {
+              DEFAULT: '#FAF6EE',
+              card: '#FDFBF7',
+              dark: '#EFE8D8',
+            },
+          },
+          fontFamily: {
+            display: ['Amiri', 'serif'],
+            sans: ['Tajawal', 'sans-serif'],
+          },
+          boxShadow: {
+            card: '0 4px 16px -3px rgba(20, 40, 75, 0.06), 0 2px 6px -2px rgba(197, 160, 89, 0.16)',
+            gold: '0 6px 18px -3px rgba(197, 160, 89, 0.42)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* خلفية عاجية فاتحة (#FAF6EE) مع نقش هندسي إسلامي خفيف جدًا */
+    body {
+      background-color: #FAF6EE;
+      background-image: url("data:image/svg+xml,%3Csvg width='104' height='104' viewBox='0 0 104 104' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C5A059' stroke-width='0.75' stroke-opacity='0.045'%3E%3Cpath d='M52 6L64.5 23.5L85.5 19.5L81.5 40.5L99 52L81.5 63.5L85.5 84.5L64.5 80.5L52 98L39.5 80.5L18.5 84.5L22.5 63.5L5 52L22.5 40.5L18.5 19.5L39.5 23.5Z'/%3E%3Crect x='30' y='30' width='44' height='44' transform='rotate(45 52 52)'/%3E%3Ccircle cx='52' cy='52' r='12'/%3E%3C/g%3E%3C/svg%3E");
+      color: #14284B;
+      overflow-x: hidden;
+    }
+
+    /* فاصل زخرفي أفقي ذهبي رفيع يتوسطه معين صغير (◆) */
+    .gold-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .gold-divider::before,
+    .gold-divider::after {
+      content: '';
+      height: 1px;
+      width: 68px;
+      background: linear-gradient(to left, rgba(197, 160, 89, 0.15), #C5A059);
+    }
+    .gold-divider::after {
+      background: linear-gradient(to right, rgba(197, 160, 89, 0.15), #C5A059);
+    }
+
+    .gold-divider-start {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 6px;
+    }
+    .gold-divider-start::after {
+      content: '';
+      height: 1px;
+      width: 96px;
+      background: linear-gradient(to left, #C5A059, rgba(197, 160, 89, 0.12));
+    }
+
+    /* الزر الأساسي: ذهبي (#C5A059) بنص كحلي (#14284B) */
+    .btn-primary-gold {
+      background: linear-gradient(135deg, #D5B16A 0%, #C5A059 55%, #B48D44 100%);
+      color: #14284B;
+      border: 1px solid #A88038;
+      transition: all 0.2s ease;
+    }
+    .btn-primary-gold:hover {
+      background: linear-gradient(135deg, #E5C47B 0%, #C5A059 100%);
+      box-shadow: 0 6px 16px -3px rgba(197, 160, 89, 0.45);
+      transform: translateY(-1px);
+    }
+    .btn-primary-gold:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    /* الزر الثانوي: بإطار ذهبي وخلفية شفافة */
+    .btn-secondary-gold {
+      background-color: transparent;
+      color: #14284B;
+      border: 1px solid #C5A059;
+      transition: all 0.2s ease;
+    }
+    .btn-secondary-gold:hover {
+      background-color: rgba(197, 160, 89, 0.14);
+      border-color: #B0883F;
+    }
+    .btn-secondary-gold:active {
+      transform: scale(0.98);
+    }
+
+    /* حركات انتقال سلسة للواجهات */
+    .fade-slide-in {
+      animation: fadeSlideIn 0.26s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* نبضة ذهبية عند تحديث النقاط فوراً */
+    @keyframes goldPulse {
+      0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(197, 160, 89, 0.7); }
+      50% { transform: scale(1.04); box-shadow: 0 0 0 8px rgba(197, 160, 89, 0); }
+      100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(197, 160, 89, 0); }
+    }
+    .pulse-gold-once {
+      animation: goldPulse 0.5s ease-out;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF6EE;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C5A059;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans antialiased text-navy selection:bg-gold selection:text-navy">
+
+  <!-- ==================== الهيدر العلوي (كحلي #14284B بإطار ذهبي #C5A059 ونجوم في الزوايا) ==================== -->
+  <header class="sticky top-0 z-40 bg-navy text-ivory border-b border-gold shadow-md">
+    <div class="relative max-w-6xl mx-auto px-4 py-3 border-x border-gold/30">
+      <!-- نجوم ذهبية صغيرة (✦) في الزوايا -->
+      <span aria-hidden="true" class="hidden sm:inline text-[11px] text-gold select-none absolute top-1.5 right-1.5 leading-none">✦</span>
+      <span aria-hidden="true" class="hidden sm:inline text-[11px] text-gold select-none absolute top-1.5 left-1.5 leading-none">✦</span>
+      <span aria-hidden="true" class="hidden sm:inline text-[11px] text-gold select-none absolute bottom-1.5 right-1.5 leading-none">✦</span>
+      <span aria-hidden="true" class="hidden sm:inline text-[11px] text-gold select-none absolute bottom-1.5 left-1.5 leading-none">✦</span>
+
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <!-- يمين الهيدر: شعار «دُرّة السجلات» الدائري المرفق كما هو بدون قص + عنوان تدريبات نافس + الوصف -->
+        <button onclick="navigateTo('home')" class="flex items-center gap-3.5 text-right group focus:outline-none max-w-2xl">
+          <div class="w-16 h-16 sm:w-[74px] sm:h-[74px] rounded-full bg-white flex items-center justify-center shrink-0 overflow-hidden shadow-sm transition-transform group-hover:scale-105">
+            <!-- شعار دُرّة السجلات الدائري: كتاب مفتوح تعلوه لؤلؤة مضيئة، عبارة «دُرّة السجلات» بخط عربي كحلي يعلوها خط ذهبي بمعين في الوسط، وإطار زخرفي هندسي إسلامي دائري ذهبي على خلفية دائرية بيضاء نقية -->
+            <img src="./durra-logo-512.png" alt="شعار دُرّة السجلات" width="74" height="74" class="w-full h-full block object-contain rounded-full"/>
+          </div>
+
+          <div class="space-y-0.5">
+            <h1 class="font-display font-bold text-xl sm:text-2xl text-ivory leading-tight">
+              تدريبات نافس
+            </h1>
+            <p class="text-xs sm:text-[13px] text-ivory/85 leading-snug">
+              منصة تفاعلية تساعد طلاب الثالث والسادس الابتدائي والثالث المتوسط على إتقان مهارات نافس
+            </p>
+            <p class="text-[11px] sm:text-xs text-gold-bright/90 leading-snug">تدريبات استرشادية مبنية على مجالات نافس – غير رسمية</p>
+          </div>
+        </button>
+
+        <!-- يسار الهيدر: زر المتجر الذهبي بنص كحلي -->
+        <div class="flex items-center gap-2 mr-auto sm:mr-0">
+          <button onclick="navigateTo('home')" class="text-xs sm:text-sm font-bold text-ivory hover:text-gold-bright border border-gold/55 hover:border-gold bg-transparent rounded-lg px-3 py-2 transition">
+            الرئيسية
+          </button>
+          <button onclick="g6Go && g6Go('certs')" class="text-xs sm:text-sm font-bold text-ivory hover:text-gold-bright border border-gold/55 hover:border-gold bg-transparent rounded-lg px-3 py-2 transition">شهاداتي</button>
+          <button type="button" onclick="openShare()" class="text-xs sm:text-sm font-bold text-navy bg-gold hover:bg-gold-bright border border-gold rounded-lg px-3 py-2 transition">
+            مشاركة
+          </button>
+          <a href="https://durrat-sijillat.com" target="_blank" rel="noopener noreferrer" class="btn-primary-gold font-extrabold rounded-lg px-4 py-2 text-xs sm:text-sm flex items-center gap-1.5">
+            <span>متجر دُرّة السجلات</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== شريط إحصائيات التقدم الفوري أعلى مساحة العمل ==================== -->
+  <section class="max-w-5xl w-full mx-auto px-4 pt-5">
+    <div id="live-stats-bar" class="bg-ivory-card border border-gold rounded-xl px-4 py-3 shadow-card flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-3 sm:gap-5">
+        <!-- النقاط الحالية -->
+        <div class="flex items-center gap-2 bg-ivory px-3 py-1.5 rounded-lg border border-gold/60">
+          <span class="text-base">🏆</span>
+          <span class="text-xs text-navy/75 font-bold">النقاط:</span>
+          <span id="stat-points" class="text-sm sm:text-base font-extrabold text-navy">0</span>
+        </div>
+
+        <!-- عدد النجوم -->
+        <div class="flex items-center gap-1.5 bg-ivory px-3 py-1.5 rounded-lg border border-gold/60">
+          <span class="text-base text-gold">★</span>
+          <span class="text-xs text-navy/75 font-bold">النجوم:</span>
+          <span id="stat-stars" class="text-sm sm:text-base font-extrabold text-navy">0</span>
+        </div>
+
+        <!-- المستوى الحالي -->
+        <div class="flex items-center gap-2 bg-ivory px-3 py-1.5 rounded-lg border border-gold/60">
+          <span class="text-xs text-navy/75 font-bold">المستوى:</span>
+          <span id="stat-level" class="text-xs sm:text-sm font-extrabold px-2.5 py-0.5 rounded border bg-gold-pale text-navy border-gold/70">🥉 برونزي</span>
+        </div>
+      </div>
+
+      <!-- زر فتح لوحة التقدم ونقاط الضعف -->
+      <button onclick="openIndexModal()" class="btn-secondary-gold font-bold text-xs sm:text-sm px-3.5 py-2 rounded-lg flex items-center gap-1.5">
+        <span class="text-gold">◆</span>
+        <span>فهرس المهارات والتغطية</span>
+      </button>
+      <button onclick="openProgressModal()" class="btn-secondary-gold font-bold text-xs sm:text-sm px-3.5 py-2 rounded-lg flex items-center gap-1.5 mr-auto sm:mr-0">
+        <span class="text-gold">◆</span>
+        <span>لوحة التقدم ونقاط الضعف</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ==================== المحتوى الرئيسي المتغير ==================== -->
+  <main id="app-container" class="flex-grow max-w-5xl w-full mx-auto px-4 py-6 sm:py-8">
+        <div class="space-y-9 fade-slide-in">
+
+          <!-- قسم المرحلة الابتدائية -->
+          <section class="space-y-4">
+            <div class="text-center sm:text-right">
+              <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy">المرحلة الابتدائية</h2>
+              <div class="gold-divider-start" aria-hidden="true">
+                <span class="text-xs text-gold">◆</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              
+          <button onclick="selectGradeCard('grade3')" class="text-right p-5 rounded-xl border transition-all flex items-start justify-between gap-4 shadow-card
+                  bg-navy text-gold-bright border-gold ring-2 ring-gold/40">
+            <div class="space-y-1.5">
+              <h4 class="font-display font-bold text-xl sm:text-2xl text-gold-bright">
+                الصف الثالث الابتدائي
+              </h4>
+              <p class="text-xs sm:text-sm leading-relaxed text-gold-bright/90">
+                تدريبات تفاعلية في القراءة والرياضيات والعلوم بأسلوب تدريبي مبسط وممتع
+              </p>
+            </div>
+            <span class="w-7 h-7 rounded-md border flex items-center justify-center shrink-0 mt-1 text-sm font-extrabold
+              border-gold-bright bg-gold text-navy">
+              ✓
+            </span>
+          </button>
+        
+          <button onclick="selectGradeCard('grade6')" class="text-right p-5 rounded-xl border transition-all flex items-start justify-between gap-4 shadow-card
+                  bg-ivory-card hover:bg-ivory-dark/70 text-navy border-gold/80 hover:border-gold">
+            <div class="space-y-1.5">
+              <h4 class="font-display font-bold text-xl sm:text-2xl text-navy">
+                الصف السادس الابتدائي
+              </h4>
+              <p class="text-xs sm:text-sm leading-relaxed text-navy/75">
+                تدريبات شاملة في القراءة والرياضيات والعلوم لطلاب الصف السادس الابتدائي
+              </p>
+            </div>
+            <span class="w-7 h-7 rounded-md border flex items-center justify-center shrink-0 mt-1 text-sm font-extrabold
+              border-gold/70 bg-ivory text-navy">
+              
+            </span>
+          </button>
+        
+            </div>
+          </section>
+
+          <!-- قسم المرحلة المتوسطة -->
+          <section class="space-y-4">
+            <div class="text-center sm:text-right">
+              <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy">المرحلة المتوسطة</h2>
+              <div class="gold-divider-start" aria-hidden="true">
+                <span class="text-xs text-gold">◆</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              
+          <button onclick="selectGradeCard('grade9')" class="text-right p-5 rounded-xl border transition-all flex items-start justify-between gap-4 shadow-card
+                  bg-ivory-card hover:bg-ivory-dark/70 text-navy border-gold/80 hover:border-gold">
+            <div class="space-y-1.5">
+              <h4 class="font-display font-bold text-xl sm:text-2xl text-navy">
+                الصف الثالث المتوسط
+              </h4>
+              <p class="text-xs sm:text-sm leading-relaxed text-navy/75">
+                تدريبات متقدمة في القراءة (لغتي) والرياضيات والعلوم لطلاب الصف الثالث المتوسط
+              </p>
+            </div>
+            <span class="w-7 h-7 rounded-md border flex items-center justify-center shrink-0 mt-1 text-sm font-extrabold
+              border-gold/70 bg-ivory text-navy">
+              
+            </span>
+          </button>
+        
+            </div>
+          </section>
+
+          <!-- مواد الصف المختار -->
+          <section class="space-y-4 pt-1">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="font-display font-bold text-2xl text-navy">
+                  مواد <span class="text-gold">الصف الثالث الابتدائي</span>
+                </h3>
+                <div class="gold-divider-start" aria-hidden="true">
+                  <span class="text-xs text-gold">◆</span>
+                </div>
+              </div>
+              <span class="text-xs font-bold bg-ivory-card border border-gold/70 text-navy px-3 py-1.5 rounded-lg">
+                3 مواد
+              </span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+              
+                  <div onclick="navigateTo('skills', { grade: 'grade3', subject: 'reading3' })" role="button" tabindex="0" class="cursor-pointer group bg-ivory-card rounded-xl border border-gold/85 hover:border-gold p-5 shadow-card hover:shadow-gold transition-all flex flex-col justify-between gap-5">
+                    <div class="space-y-3">
+                      <div class="flex items-center justify-between">
+                        <div class="w-12 h-12 rounded-lg bg-navy text-gold border border-gold text-2xl flex items-center justify-center transition-transform group-hover:scale-105">
+                          📖
+                        </div>
+                        <span class="text-xs font-bold bg-gold-pale text-navy border border-gold/60 px-3 py-1 rounded">
+                          3 مهارات
+                        </span>
+                      </div>
+                      <div>
+                        <h4 class="font-display font-bold text-2xl text-navy group-hover:text-gold transition-colors">
+                          القراءة
+                        </h4>
+                        <p class="text-xs sm:text-sm text-navy/75 mt-1 leading-relaxed">
+                          المفردات والسياق، المعلومات الصريحة، والفكرة الرئيسة
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="space-y-2.5 pt-3 border-t border-gold/30">
+                      <div class="flex items-center justify-between text-xs font-bold text-navy">
+                        <span>المتقن: 0 من 3</span>
+                        <span>0%</span>
+                      </div>
+                      <div class="w-full h-2 bg-ivory-dark rounded-full overflow-hidden border border-gold/30">
+                        <div class="h-full bg-gold rounded-full transition-all duration-500" style="width: 0%"></div>
+                      </div>
+                      <div class="pt-1">
+                        <span class="btn-primary-gold w-full inline-flex items-center justify-center gap-2 font-extrabold py-2.5 rounded-lg text-sm">
+                          <span>عرض المهارات</span>
+                          <span>←</span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                
+                  <div onclick="navigateTo('skills', { grade: 'grade3', subject: 'math3' })" role="button" tabindex="0" class="cursor-pointer group bg-ivory-card rounded-xl border border-gold/85 hover:border-gold p-5 shadow-card hover:shadow-gold transition-all flex flex-col justify-between gap-5">
+                    <div class="space-y-3">
+                      <div class="flex items-center justify-between">
+                        <div class="w-12 h-12 rounded-lg bg-navy text-gold border border-gold text-2xl flex items-center justify-center transition-transform group-hover:scale-105">
+                          🔢
+                        </div>
+                        <span class="text-xs font-bold bg-gold-pale text-navy border border-gold/60 px-3 py-1 rounded">
+                          3 مهارات
+                        </span>
+                      </div>
+                      <div>
+                        <h4 class="font-display font-bold text-2xl text-navy group-hover:text-gold transition-colors">
+                          الرياضيات
+                        </h4>
+                        <p class="text-xs sm:text-sm text-navy/75 mt-1 leading-relaxed">
+                          القيمة المنزلية، العمليات الحسابية، والهندسة والقياس
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="space-y-2.5 pt-3 border-t border-gold/30">
+                      <div class="flex items-center justify-between text-xs font-bold text-navy">
+                        <span>المتقن: 0 من 3</span>
+                        <span>0%</span>
+                      </div>
+                      <div class="w-full h-2 bg-ivory-dark rounded-full overflow-hidden border border-gold/30">
+                        <div class="h-full bg-gold rounded-full transition-all duration-500" style="width: 0%"></div>
+                      </div>
+                      <div class="pt-1">
+                        <span class="btn-primary-gold w-full inline-flex items-center justify-center gap-2 font-extrabold py-2.5 rounded-lg text-sm">
+                          <span>عرض المهارات</span>
+                          <span>←</span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                
+                  <div onclick="navigateTo('skills', { grade: 'grade3', subject: 'science3' })" role="button" tabindex="0" class="cursor-pointer group bg-ivory-card rounded-xl border border-gold/85 hover:border-gold p-5 shadow-card hover:shadow-gold transition-all flex flex-col justify-between gap-5">
+                    <div class="space-y-3">
+                      <div class="flex items-center justify-between">
+                        <div class="w-12 h-12 rounded-lg bg-navy text-gold border border-gold text-2xl flex items-center justify-center transition-transform group-hover:scale-105">
+                          🌱
+                        </div>
+                        <span class="text-xs font-bold bg-gold-pale text-navy border border-gold/60 px-3 py-1 rounded">
+                          2 مهارات
+                        </span>
+                      </div>
+                      <div>
+                        <h4 class="font-display font-bold text-2xl text-navy group-hover:text-gold transition-colors">
+                          العلوم
+                        </h4>
+                        <p class="text-xs sm:text-sm text-navy/75 mt-1 leading-relaxed">
+                          المخلوقات الحية وحاجاتها، والمادة والطاقات والطقس
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="space-y-2.5 pt-3 border-t border-gold/30">
+                      <div class="flex items-center justify-between text-xs font-bold text-navy">
+                        <span>المتقن: 0 من 2</span>
+                        <span>0%</span>
+                      </div>
+                      <div class="w-full h-2 bg-ivory-dark rounded-full overflow-hidden border border-gold/30">
+                        <div class="h-full bg-gold rounded-full transition-all duration-500" style="width: 0%"></div>
+                      </div>
+                      <div class="pt-1">
+                        <span class="btn-primary-gold w-full inline-flex items-center justify-center gap-2 font-extrabold py-2.5 rounded-lg text-sm">
+                          <span>عرض المهارات</span>
+                          <span>←</span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                
+            </div>
+          </section>
+
+        </div>
+      </main>
+
+  <!-- ==================== التذييل (FOOTER) ==================== -->
+  <footer class="bg-navy text-ivory border-t border-gold mt-14 pb-24 sm:pb-12">
+    <div class="relative max-w-6xl mx-auto px-4 py-8 border-x border-gold/25 text-center space-y-3">
+      <span aria-hidden="true" class="hidden sm:inline text-[11px] text-gold select-none absolute top-2 right-2 leading-none">✦</span>
+      <span aria-hidden="true" class="hidden sm:inline text-[11px] text-gold select-none absolute top-2 left-2 leading-none">✦</span>
+
+      <div class="font-display font-bold text-xl sm:text-2xl text-gold flex items-center justify-center gap-2">
+        <span>◆</span>
+        <span>© دُرّة السجلات – جميع الحقوق محفوظة</span>
+        <span>◆</span>
+      </div>
+      <a href="https://durrat-sijillat.com" target="_blank" rel="noopener noreferrer" class="inline-flex rounded-lg bg-[#C5A059] px-4 py-2 font-bold text-[#14284B]">متجر دُرّة السجلات ↗</a>
+      <p class="text-sm sm:text-base text-ivory/90 max-w-3xl mx-auto leading-relaxed">
+        تنويه: جميع الأسئلة والتمارين في هذه المنصة هي أسئلة تدريبية بأسلوب نافس من إعداد منصة «دُرّة السجلات» لأغراض التدريب التعليمي، وليست أسئلة رسمية أو صادرة من هيئة تقويم التعليم. تعمل المنصة بالكامل محليًا على جهازك دون تسجيل دخول أو جمع أي بيانات شخصية.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==================== زر واتساب عائم ثابت في الزاوية اليسرى السفلية ==================== -->
+  <a href="https://wa.me/966566498424" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب" class="fixed bottom-5 left-5 z-50 bg-navy hover:bg-navy-light text-gold border border-gold rounded-full p-3.5 shadow-gold flex items-center gap-2 transition-transform hover:scale-105 active:scale-95">
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"></path>
+    </svg>
+    <span class="hidden sm:inline text-xs font-bold pl-1 text-ivory">واتساب</span>
+  </a>
+
+  <div id="index-modal" class="fixed inset-0 z-50 hidden bg-navy-dark/65 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
+    <div class="bg-ivory border border-gold rounded-xl max-w-4xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="bg-navy text-ivory px-5 py-4 flex items-center justify-between border-b border-gold">
+        <div>
+          <h2 class="font-display font-bold text-xl text-gold">فهرس المهارات والتغطية</h2>
+          <p class="text-xs text-ivory/80">تغطية نواتج التعلم المنشورة للعموم</p>
+        </div>
+        <button onclick="closeIndexModal()" class="w-9 h-9 rounded-lg border border-gold/60 hover:bg-gold/15 flex items-center justify-center text-gold font-bold">✕</button>
+      </div>
+      <div id="index-modal-body" class="p-5 overflow-y-auto space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- ==================== نافذة لوحة التقدم ونقاط الضعف ==================== -->
+  <div id="progress-modal" class="fixed inset-0 z-50 hidden bg-navy-dark/65 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
+    <div class="bg-ivory border border-gold rounded-xl max-w-3xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden fade-slide-in">
+      <div class="bg-navy text-ivory px-5 py-4 flex items-center justify-between border-b border-gold">
+        <div class="flex items-center gap-2.5">
+          <span class="text-lg text-gold">◆</span>
+          <div>
+            <h2 class="font-display font-bold text-xl text-gold">لوحة التقدم ونقاط الضعف</h2>
+            <p class="text-xs text-ivory/80">نسب الإتقان والنجوم والمهارات المقترح مراجعتها</p>
+          </div>
+        </div>
+        <button onclick="closeProgressModal()" class="w-9 h-9 rounded-lg border border-gold/60 hover:bg-gold/15 flex items-center justify-center text-gold font-bold transition">
+          ✕
+        </button>
+      </div>
+      <div id="progress-modal-body" class="p-5 overflow-y-auto space-y-6">
+        <!-- يُملأ ديناميكياً -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== نافذة تأكيد إعادة الضبط ==================== -->
+  <div id="confirm-reset-modal" class="fixed inset-0 z-[60] hidden bg-navy-dark/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-ivory-card border border-gold rounded-xl max-w-md w-full p-6 text-center shadow-2xl space-y-4 fade-slide-in">
+      <div class="w-12 h-12 rounded-lg border border-gold bg-gold-pale text-navy flex items-center justify-center mx-auto text-xl">◆</div>
+      <h3 class="font-display font-bold text-2xl text-navy">إعادة ضبط التقدم المحلي؟</h3>
+      <p class="text-sm text-navy/80 leading-relaxed">
+        سيتم تصفير النقاط والنجوم والمستوى ونسب الإتقان المحفوظة على هذا الجهاز. هل ترغب بالاستمرار؟
+      </p>
+      <div class="flex items-center justify-center gap-3 pt-2">
+        <button onclick="confirmResetProgress()" class="btn-primary-gold font-extrabold px-5 py-2.5 rounded-lg text-sm">
+          تأكيد إعادة الضبط
+        </button>
+        <button onclick="closeConfirmResetModal()" class="btn-secondary-gold font-bold px-5 py-2.5 rounded-lg text-sm">
+          إلغاء
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="./g6v2-data.js"></script>
+  <script src="./nafes-cert.js"></script>
+<script src="./g6v2-app.js"></script>
+  <script src="./ext-skills.js"></script>
+  <script>
+    /**
+     * ============================================================================
+     * 1. بنك البيانات والأسئلة التدريبية (5 أسئلة لكل مهارة + شرح مختصر)
+     * ============================================================================
+     */
+    const PLATFORM_DATA = {
+      grade3: {
+        id: 'grade3',
+        title: 'الصف الثالث الابتدائي',
+        stage: 'primary',
+        description: 'تدريبات تفاعلية في القراءة والرياضيات والعلوم بأسلوب تدريبي مبسط وممتع',
+        subjects: {
+          reading3: {
+            id: 'reading3',
+            title: 'القراءة',
+            icon: '📖',
+            description: 'المفردات والدلالات، الأفكار والمعلومات، التقويم وإبداء الرأي',
+            skills: [
+              {
+                id: 'g3_read_vocab',
+                title: 'فهم المفردات والتراكيب من السياق',
+                domain: 'مجال القراءة – المفردات',
+                questions: [
+                  {
+                    question: 'ما معنى كلمة (ابتهجَ) في قولنا: «ابتهجَ الأطفالُ عند رؤيةِ الهلال»؟',
+                    options: ['فرحَ وسُرَّ', 'غضبَ وعبسَ', 'تعبَ ونعسَ', 'خافَ واختبأ'],
+                    correct: 0,
+                    explanation: 'كلمة (ابتهجَ) تعني فرحَ وسُرَّ، وهو الشعور الطبيعي عند رؤية الهلال.'
+                  },
+                  {
+                    question: 'ما ضد كلمة (الصدق) في جملة: «الصدقُ صفةٌ حميدةٌ تقربُنا من الناس»؟',
+                    options: ['الأمانة', 'الكذب', 'الوفاء', 'التعاون'],
+                    correct: 1,
+                    explanation: 'ضد الصدق هو الكذب؛ فالصدق قول الحق والكذب خلافه.'
+                  },
+                  {
+                    question: 'جمع كلمة (مكتبة) هو:',
+                    options: ['مكاتب', 'مكتبات', 'كُتُب', 'مُكتَّبون'],
+                    correct: 1,
+                    explanation: 'كلمة (مكتبة) اسم مؤنث يُجمع بزيادة ألف وتاء مفتوحة ليصبح (مكتبات).'
+                  },
+                  {
+                    question: 'أيُّ الكلمات الآتية تُكمل الجملة: «يحرصُ التلميذُ النجيبُ على ........ دروسه يومياً»؟',
+                    options: ['إهمال', 'مراجعة', 'نسيان', 'تأجيل'],
+                    correct: 1,
+                    explanation: 'التلميذ النجيب يحرص على مراجعة دروسه يومياً ليثبت ما تعلمه.'
+                  },
+                  {
+                    question: 'ما مرادف كلمة (الوافر) في عبارة: «نتمنى لكم حظاً وافراً»؟',
+                    options: ['القليل', 'الكثير والغزير', 'الناقص', 'البعيد'],
+                    correct: 1,
+                    explanation: 'الوافر يعني الكثير والغزير التام.'
+                  }
+                ]
+              },
+              {
+                id: 'g3_read_explicit',
+                title: 'استخراج المعلومات الصريحة من النص',
+                domain: 'مجال القراءة – الفهم المباشر',
+                questions: [
+                  {
+                    question: 'في عبارة: «غرسَ سالمٌ شجرةً في حديقة المنزل صباح يوم الخميس»، متى غرس سالم الشجرة؟',
+                    options: ['مساء يوم الخميس', 'صباح يوم الخميس', 'صباح يوم الجمعة', 'عصر يوم الأربعاء'],
+                    correct: 1,
+                    explanation: 'ورد الزمن صراحة في العبارة وهو: «صباح يوم الخميس».'
+                  },
+                  {
+                    question: 'في جملة: «تقرأُ ريمُ قصةً مصورةً في غرفة القراءة»، أين تقرأ ريم؟',
+                    options: ['في الملعب', 'في غرفة القراءة', 'في المطبخ', 'في الحافلة'],
+                    correct: 1,
+                    explanation: 'المكان المذكور بوضوح في الجملة هو «غرفة القراءة».'
+                  },
+                  {
+                    question: 'في عبارة: «تُعطي النحلةُ العسلَ المفيدَ وتُلقِّحُ الأزهارَ»، ماذا تعطي النحلة؟',
+                    options: ['الحليب', 'العسل المفيد', 'الصوف', 'الخشب'],
+                    correct: 1,
+                    explanation: 'تُذكر النتيجة مباشرة في الجملة: «تُعطي النحلةُ العسلَ المفيدَ».'
+                  },
+                  {
+                    question: 'في جملة: «استقلَّ المسافرون القطارَ متجهين إلى المدينة»، ما وسيلة النقل التي استقلها المسافرون؟',
+                    options: ['السيارة', 'الطائرة', 'القطار', 'السفينة'],
+                    correct: 2,
+                    explanation: 'الوسيلة المذكورة في الجملة هي «القطار».'
+                  },
+                  {
+                    question: 'في عبارة: «يغسلُ وليدٌ أسنانَه بالفرشاة والمعجون بعد الطعام»، متى يغسل وليد أسنانه؟',
+                    options: ['قبل النوم فقط', 'بعد الطعام', 'في الصباح الباكر فقط', 'أثناء اللعب'],
+                    correct: 1,
+                    explanation: 'ورد في العبارة صراحة أن ذلك يكون «بعد الطعام».'
+                  }
+                ]
+              },
+              {
+                id: 'g3_read_idea',
+                title: 'تحديد الفكرة الرئيسة والاستنتاج',
+                domain: 'مجال القراءة – الاستنتاج',
+                questions: [
+                  {
+                    question: 'فقرة تتحدث عن فوائد شرب الماء النظيف والاعتدال فيه وحفظه من الهدر. ما الفكرة الرئيسة لها؟',
+                    options: ['أنواع الفواكه الصيفية', 'أهمية الماء وترشيد استهلاكه', 'قواعد كرة القدم', 'تنظيف النوافذ'],
+                    correct: 1,
+                    explanation: 'الفكرة الرئيسة تجمع محور الفقرة وهو أهمية الماء والحفاظ عليه من الهدر.'
+                  },
+                  {
+                    question: 'إذا رأيتَ سماءً ملبدة بالغيوم الداكنة وسمعتَ صوت الرعد، فماذا تستنتج؟',
+                    options: ['أن الجو شديد الحرارة', 'احتمال هطول المطر قريباً', 'أن الليل قد انتهى', 'أن الرياح منعدمة'],
+                    correct: 1,
+                    explanation: 'الغيوم الداكنة والرعد من العلامات المرتبطة بقرب هطول المطر.'
+                  },
+                  {
+                    question: 'طالب يرتب كتبه وحقيبته كل مساء قبل النوم. ماذا يدل هذا السلوك؟',
+                    options: ['على التنظيم والاعتماد على النفس', 'على إهمال الواجبات', 'على كثرة اللعب', 'على نسيان المواعيد'],
+                    correct: 0,
+                    explanation: 'ترتيب الأدوات مسبقاً يدل على التنظيم والانضباط.'
+                  },
+                  {
+                    question: 'أنسب عنوان لنص يشرح كيف نعتني بالكتاب المدرسي ونحافظ على أوراقه هو:',
+                    options: ['المحافظة على الكتاب المدرسي', 'رحلة إلى البحر', 'صناعة الفخار', 'ألوان قوس المطر'],
+                    correct: 0,
+                    explanation: 'العنوان يعبر مباشرة عن مضمون النص حول العناية بالكتاب.'
+                  },
+                  {
+                    question: 'إذا تعاون أفراد الفريق وقسّموا المهام بينهم، فما النتيجة المتوقعة؟',
+                    options: ['إنجاز العمل بسهولة وإتقان', 'تعطل العمل وتأخره', 'زيادة الخلافات', 'ضياع الوقت'],
+                    correct: 0,
+                    explanation: 'التعاون وتقسيم الأدوار يساعدان على إتمام العمل بنجاح وإتقان.'
+                  }
+                ]
+              }
+            ]
+          },
+          math3: {
+            id: 'math3',
+            title: 'الرياضيات',
+            icon: '🔢',
+            description: 'الأعداد والعمليات، الجبر، الهندسة والقياس، الإحصاء',
+            skills: [
+              {
+                id: 'g3_math_place',
+                title: 'القيمة المنزلية ومقارنة الأعداد',
+                domain: 'مجال الرياضيات – الأعداد',
+                questions: [
+                  {
+                    question: 'ما القيمة المنزلية للرقم (6) في العدد 3642؟',
+                    options: ['6', '60', '600', '6000'],
+                    correct: 2,
+                    explanation: 'الرقم 6 في منزلة المئات (آحاد: 2، عشرات: 4، مئات: 6)، فقيمته 600.'
+                  },
+                  {
+                    question: 'أيُّ الأعداد الآتية هو الأكبر؟',
+                    options: ['2815', '2581', '2851', '2185'],
+                    correct: 2,
+                    explanation: 'في منزلة الألوف والمئات يتساوى 2815 و2851، وبمقارنة العشرات: 5 عشرات أكبر من 1 عشرة.'
+                  },
+                  {
+                    question: 'العدد (أربعة آلاف ومئتان وثلاثة) يُكتب بالصيغة القياسية:',
+                    options: ['4230', '4203', '4023', '4320'],
+                    correct: 1,
+                    explanation: '4 في الألوف، 2 في المئات، 0 في العشرات، و3 في الآحاد = 4203.'
+                  },
+                  {
+                    question: 'ما العدد التالي في النمط: 110 ، 130 ، 150 ، ...... ؟',
+                    options: ['160', '170', '180', '155'],
+                    correct: 1,
+                    explanation: 'نضيف 20 في كل مرة: 150 + 20 = 170.'
+                  },
+                  {
+                    question: 'تقريب العدد 578 إلى أقرب مئة هو:',
+                    options: ['500', '580', '600', '700'],
+                    correct: 2,
+                    explanation: 'منزلة العشرات فيها 7 (أكبر من 5)، لذا يُقرّب العدد 578 إلى 600.'
+                  }
+                ]
+              },
+              {
+                id: 'g3_math_ops',
+                title: 'الجمع والطرح والضرب والقسمة',
+                domain: 'مجال الرياضيات – العمليات',
+                questions: [
+                  {
+                    question: 'ما ناتج جمع: 345 + 214؟',
+                    options: ['559', '549', '659', '539'],
+                    correct: 0,
+                    explanation: 'نجمع الآحاد (5+4=9)، العشرات (4+1=5)، المئات (3+2=5) فيكون الناتج 559.'
+                  },
+                  {
+                    question: 'في الفصل 5 مجموعات، في كل مجموعة 4 طلاب. كم عدد الطلاب؟',
+                    options: ['9 طلاب', '15 طالباً', '20 طالباً', '25 طالباً'],
+                    correct: 2,
+                    explanation: 'نضرب عدد المجموعات في عدد طلاب كل مجموعة: 5 × 4 = 20 طالباً.'
+                  },
+                  {
+                    question: 'ناتج الطرح: 680 − 250 يساوي:',
+                    options: ['430', '420', '930', '330'],
+                    correct: 0,
+                    explanation: 'نطرح الآحاد (0-0=0)، العشرات (8-5=3)، المئات (6-2=4) فينتج 430.'
+                  },
+                  {
+                    question: 'قُسّمت 24 تفاحة بالتساوي على 4 أطباق. كم تفاحة في كل طبق؟',
+                    options: ['5 تفاحات', '6 تفاحات', '8 تفاحات', '4 تفاحات'],
+                    correct: 1,
+                    explanation: 'بقسمة 24 على 4 نحصل على 6 تفاحات في كل طبق لأن 6 × 4 = 24.'
+                  },
+                  {
+                    question: 'ناتج ضرب: 8 × 0 يساوي:',
+                    options: ['8', '0', '1', '80'],
+                    correct: 1,
+                    explanation: 'خاصية الضرب في صفر: ناتج ضرب أي عدد في صفر يساوي دائماً صفراً.'
+                  }
+                ]
+              },
+              {
+                id: 'g3_math_geo',
+                title: 'الأشكال الهندسية والقياس والمحيط',
+                domain: 'مجال الرياضيات – الهندسة والقياس',
+                questions: [
+                  {
+                    question: 'مربع طول ضلعه 6 سم. ما محيطه؟',
+                    options: ['12 سم', '18 سم', '24 سم', '36 سم'],
+                    correct: 2,
+                    explanation: 'محيط المربع يساوي مجموع أطوال أضلاعه الأربعة: 6 + 6 + 6 + 6 = 24 سم.'
+                  },
+                  {
+                    question: 'الوحدة الأنسب لقياس طول كتاب الرياضيات هي:',
+                    options: ['الكيلومتر', 'المتر', 'السنتمتر', 'اللتر'],
+                    correct: 2,
+                    explanation: 'السنتمتر (سم) مناسب لقياس الأطوال الصغيرة مثل الكتاب والقلم.'
+                  },
+                  {
+                    question: 'كم ضلعاً للمثلث؟',
+                    options: ['2', '3', '4', '5'],
+                    correct: 1,
+                    explanation: 'المثلث شكل هندسي مغلق مكوّن من 3 أضلاع و3 زوايا.'
+                  },
+                  {
+                    question: 'كم دقيقة في الساعة الكاملة؟',
+                    options: ['30 دقيقة', '45 دقيقة', '60 دقيقة', '100 دقيقة'],
+                    correct: 2,
+                    explanation: 'الساعة الواحدة تساوي 60 دقيقة.'
+                  },
+                  {
+                    question: 'أيُّ المجسمات الآتية له 6 أوجه مربعة متطابقة؟',
+                    options: ['الكرة', 'المكعب', 'المخروط', 'الأسطوانة'],
+                    correct: 1,
+                    explanation: 'المكعب له 6 أوجه جميعها مربعات متطابقة.'
+                  }
+                ]
+              }
+            ]
+          },
+          science3: {
+            id: 'science3',
+            title: 'العلوم',
+            icon: '🌱',
+            description: 'المخلوقات الحية وحاجاتها، والمادة والطاقات والطقس',
+            skills: [
+              {
+                id: 'g3_sci_living',
+                title: 'المخلوقات الحية وحاجاتها الأساسية',
+                domain: 'مجال العلوم – علوم الحياة',
+                questions: [
+                  {
+                    question: 'ما الحاجات الأساسية التي يحتاج إليها النبات لكي ينمو ويعيش؟',
+                    options: ['الماء والهواء والضوء والتربة المناسبة', 'السكر والحلوى فقط', 'الظلام الدائم', 'البطاريات'],
+                    correct: 0,
+                    explanation: 'يحتاج النبات إلى الماء والهواء والضوء والمواد المغذية للنمو.'
+                  },
+                  {
+                    question: 'أيُّ أجزاء النبات يمتص الماء والأملاح من التربة ويثبّته؟',
+                    options: ['الجذور', 'الأزهار', 'الأوراق', 'الثمار'],
+                    correct: 0,
+                    explanation: 'الجذور تثبّت النبات في التربة وتمتص الماء والأملاح.'
+                  },
+                  {
+                    question: 'أيُّ الحيوانات الآتية يتغذى على النباتات فقط؟',
+                    options: ['الأرنب', 'الأسد', 'الصقر', 'التمساح'],
+                    correct: 0,
+                    explanation: 'الأرنب من آكلات الأعشاب التي تتغذى على النباتات.'
+                  },
+                  {
+                    question: 'ما الذي يساعد الأسماك على التنفس تحت الماء؟',
+                    options: ['الخياشيم', 'الأجنحة', 'الريش', 'الصدفة'],
+                    correct: 0,
+                    explanation: 'تتنفس الأسماك الأكسجين المذاب في الماء عن طريق الخياشيم.'
+                  },
+                  {
+                    question: 'أيُّ مما يأتي يُعدُّ من المخلوقات الحية؟',
+                    options: ['النخلة', 'الصخرة', 'الكرسي', 'المرآة'],
+                    correct: 0,
+                    explanation: 'النخلة مخلوق حي ينمو ويتغذى ويحتاج إلى الماء والضوء.'
+                  }
+                ]
+              },
+              {
+                id: 'g3_sci_matter_weather',
+                title: 'حالات المادة والضوء والحرارة والطقس',
+                domain: 'مجال العلوم – المادة والطبيعة',
+                questions: [
+                  {
+                    question: 'عندما يتحول الماء السائل إلى ثلج صلب بالتبريد، يُسمّى ذلك:',
+                    options: ['التجمد', 'التبخر', 'الانصهار', 'التكثف'],
+                    correct: 0,
+                    explanation: 'التجمد هو تحول المادة من الحالة السائلة إلى الحالة الصلبة بانخفاض درجة الحرارة.'
+                  },
+                  {
+                    question: 'أيُّ الأجسام الآتية يُعدُّ مصدراً طبيعياً للضوء والحرارة؟',
+                    options: ['الشمس', 'المصباح اليدوي', 'الشمعة', 'شاشة الهاتف'],
+                    correct: 0,
+                    explanation: 'الشمس مصدر طبيعي رئيس للضوء والحرارة على سطح الأرض.'
+                  },
+                  {
+                    question: 'أيُّ أداة نستخدمها لقياس درجة الحرارة؟',
+                    options: ['ميزان الحرارة (الترمومتر)', 'المسطرة', 'الساعة', 'الميزان ذو الكفتين'],
+                    correct: 0,
+                    explanation: 'ميزان الحرارة يُستخدم لقياس مدى سخونة أو برودة الأجسام والجو.'
+                  },
+                  {
+                    question: 'ما الصوت الذي ينتج عن اهتزاز الأجسام بقوة وسرعة؟',
+                    options: ['صوت مرتفع', 'صوت منعدم', 'ضوء أزرق', 'تجمد سريع'],
+                    correct: 0,
+                    explanation: 'تنتج الأصوات عن اهتزاز الأجسام، وكلما زادت قوة الاهتزاز علا الصوت.'
+                  },
+                  {
+                    question: 'أيُّ مما يأتي يصف حالة الطقس في يوم ما؟',
+                    options: ['مشمس ومعتدل الحرارة مع نسيم خفيف', 'طول النهر بالكيلومترات', 'عدد صفحات الكتاب', 'لون الحقيبة المدرسية'],
+                    correct: 0,
+                    explanation: 'الطقس يصف حالة الجو من حرارة ورياح وأمطار وسحب في وقت قصير.'
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+
+      grade6: {
+        id: 'grade6',
+        title: 'الصف السادس الابتدائي',
+        stage: 'primary',
+        description: 'تدريبات شاملة في القراءة والرياضيات والعلوم لطلاب الصف السادس الابتدائي',
+        subjects: {
+          reading6: {
+            id: 'reading6',
+            title: 'القراءة',
+            icon: '📚',
+            description: 'المفردات والدلالات، الأفكار والمعلومات، التقويم وإبداء الرأي',
+            skills: [
+              {
+                id: 'g6_read_inference',
+                title: 'الاستنتاج وتحليل العلاقات في النص',
+                domain: 'مجال القراءة – التحليل',
+                questions: [
+                  {
+                    question: 'إذا زادت المساحات الخضراء والأشجار في الحي، فما العلاقة بين ذلك وجودة الهواء؟',
+                    options: ['علاقة تضاد', 'علاقة سبب ونتيجة', 'لا توجد علاقة', 'علاقة مقارنة عددية'],
+                    correct: 1,
+                    explanation: 'زيادة الأشجار سبب يسهم في تنقية الهواء وتحسين جودته (النتيجة).'
+                  },
+                  {
+                    question: 'عبارة: «وقفَ البطلُ مرفوعَ الرأسِ يبتسمُ بثقةٍ» تدل على:',
+                    options: ['الخوف والتردد', 'الفخر والثقة بالنفس', 'الحزن والانكسار', 'النعاس والتعب'],
+                    correct: 1,
+                    explanation: 'رفع الرأس والابتسامة الواثقة تعبيران دالان على الفخر والثقة.'
+                  },
+                  {
+                    question: 'أيُّ الجمل الآتية تُعدُّ (حقيقةً علمية)؟',
+                    options: [
+                      'الربيع أجمل فصول السنة عند الجميع.',
+                      'تغلي المياه النقية عند 100 درجة مئوية في الظروف القياسية.',
+                      'قراءة الشعر أسهل من قراءة القصة.',
+                      'اللون الأزرق أفضل من اللون الأخضر.'
+                    ],
+                    correct: 1,
+                    explanation: 'درجة غليان الماء النقي حقيقة علمية قابلة للقياس والتحقق، بينما البقية آراء.'
+                  },
+                  {
+                    question: 'لماذا تلجأ بعض الطيور إلى الهجرة الموسمية؟',
+                    options: ['للبحث عن الدفء والغذاء وتجنب قسوة الطقس', 'لتغيير لون ريشها فقط', 'لأنها لا تحب الطيران نهاراً', 'لعدم وجود أجنحة لها'],
+                    correct: 0,
+                    explanation: 'تُهاجر الطيور بحثاً عن المناخ الملائم والغذاء خلال تغير الفصول.'
+                  },
+                  {
+                    question: 'إذا قيل: «الوقتُ كالسيفِ إن لم تقطَعْهُ قطعَك»، فالمعنى المقصود هو:',
+                    options: ['ضرورة استثمار الوقت فيما ينفع قبل فواته', 'صناعة السيوف القديمة', 'إهمال تنظيم اليوم', 'النوم لساعات طويلة'],
+                    correct: 0,
+                    explanation: 'يشبّه المثل الوقت بالسيف الذي ينبغي استثماره بحكمة وإلا ضاع أثره.'
+                  }
+                ]
+              },
+              {
+                id: 'g6_read_vocab',
+                title: 'المفردات الدقيقة والتذوق اللغوي',
+                domain: 'مجال القراءة – البلاغة والمفردات',
+                questions: [
+                  {
+                    question: 'ما معنى (نالَ) في جملة: «نالَ المتفوقُ جائزةَ التميز»؟',
+                    options: ['حصلَ على', 'رفضَ', 'أضاعَ', 'انتظرَ'],
+                    correct: 0,
+                    explanation: 'نالَ الشيءَ أي حصل عليه وظفر به.'
+                  },
+                  {
+                    question: 'في قولنا: «العلمُ نورٌ يهدي العقول»، شُبِّه العلمُ بـ:',
+                    options: ['النور', 'الظلام', 'الحجر', 'الريح'],
+                    correct: 0,
+                    explanation: 'شُبِّه العلم بالنور لبيان أثره في الهداية وكشف الحقائق.'
+                  },
+                  {
+                    question: 'جمع كلمة (فضيلة) هو:',
+                    options: ['فضائل', 'أفاضل', 'فضول', 'مفضولون'],
+                    correct: 0,
+                    explanation: 'الجمع الصحيح لكلمة (فضيلة) هو (فضائل).'
+                  },
+                  {
+                    question: 'أيُّ الجمل الآتية أسلوب تعجب؟',
+                    options: [
+                      'ما أجملَ النظامَ في المدرسة!',
+                      'متى يبدأ الاختبار؟',
+                      'حافظْ على نظافة صفك.',
+                      'الكتابُ مفيدٌ.'
+                    ],
+                    correct: 0,
+                    explanation: 'صيغة «ما أجملَ ...!» من صيغ التعجب القياسية.'
+                  },
+                  {
+                    question: 'ضد كلمة (الإسراف) في استهلاك الماء هو:',
+                    options: ['التبذير', 'الترشيد والاعتدال', 'الإهمال', 'التفريط'],
+                    correct: 1,
+                    explanation: 'الإسراف هو مجاوزة الحد، وضده الترشيد والاعتدال في الاستخدام.'
+                  }
+                ]
+              },
+              {
+                id: 'g6_read_summary',
+                title: 'التلخيص وتحديد الأفكار الرئيسة',
+                domain: 'مجال القراءة – استيعاب المقروء',
+                questions: [
+                  {
+                    question: 'ما الصفة الأساسية للتلخيص الجيد لنص معلوماتي؟',
+                    options: [
+                      'إبراز الأفكار الرئيسة بإيجاز ودقة دون إخلال بالمعنى',
+                      'حذف الفكرة الأساسية والإبقاء على الأمثلة فقط',
+                      'إضافة معلومات خارجية غير موجودة في النص',
+                      'تكرار الجمل نفسها دون اختصار'
+                    ],
+                    correct: 0,
+                    explanation: 'التلخيص يركز على الأفكار الأساسية بأسلوب موجز وواضح.'
+                  },
+                  {
+                    question: 'نص يشرح أهمية المحميات الطبيعية في حماية الحيوانات المهددة بالانقراض. ما الفكرة الرئيسة؟',
+                    options: [
+                      'دور المحميات الطبيعية في حماية الحياة الفطرية',
+                      'أنواع السيارات الحديثة',
+                      'طرق بناء الجسور',
+                      'أسماء الشهور الهجرية'
+                    ],
+                    correct: 0,
+                    explanation: 'الفكرة الرئيسة تعبر عن الهدف الأساسي للنص وهو حماية الحياة الفطرية عبر المحميات.'
+                  },
+                  {
+                    question: 'أيُّ الجمل الآتية تُعدُّ فكرة فرعية تحت موضوع «فوائد القراءة»؟',
+                    options: [
+                      'تُثري القراءةُ رصيدَ الفردِ من المفردات اللغوية.',
+                      'تقع القارة القطبية الجنوبية في أقصى الجنوب.',
+                      'تتكون الذرة من نواة وإلكترونات.',
+                      'تُزرع أشجار الزيتون في المناطق المعتدلة.'
+                    ],
+                    correct: 0,
+                    explanation: 'إثراء المفردات اللغوية من الفوائد المباشرة المرتبطة بموضوع القراءة.'
+                  },
+                  {
+                    question: 'إذا التزم الطالب بجدول مراجعة منتظم قبل الاختبار، فما النتيجة الأقرب؟',
+                    options: [
+                      'الاستعداد الهادئ وتقليل التوتر',
+                      'تراكم الدروس في اللحظة الأخيرة',
+                      'نسيان جميع الدروس',
+                      'عدم معرفة مواعيد المواد'
+                    ],
+                    correct: 0,
+                    explanation: 'التخطيط المسبق والمراجعة المنظمة يمنحان استعداداً أفضل وهدوءاً نفسياً.'
+                  },
+                  {
+                    question: 'ما معنى كلمة (يعززُ) في جملة: «يعززُ التعاونُ روحَ الفريق»؟',
+                    options: ['يقوّي ويدعم', 'يُضعف', 'يُنهي', 'يؤخر'],
+                    correct: 0,
+                    explanation: 'يعززُ أي يقوّي ويدعم ويرسّخ.'
+                  }
+                ]
+              }
+            ]
+          },
+          math6: {
+            id: 'math6',
+            title: 'الرياضيات',
+            icon: '📐',
+            description: 'الأعداد والعمليات، الجبر، الهندسة والقياس، الإحصاء',
+            skills: [
+              {
+                id: 'g6_math_percent',
+                title: 'الكسور والنسب المئوية والكسور العشرية',
+                domain: 'مجال الرياضيات – الأعداد والنسب',
+                questions: [
+                  {
+                    question: 'ما الكسر العشري المكافئ للنسبة المئوية 75%؟',
+                    options: ['0.75', '7.5', '0.075', '0.57'],
+                    correct: 0,
+                    explanation: '75% تعني 75 من 100 وتُكتب عشرياً على صورة 0.75.'
+                  },
+                  {
+                    question: 'ما ناتج جمع: ربع + نصف في أبسط صورة؟',
+                    options: ['ثلاثة أرباع', 'ثُلث', 'نصف', 'سُدس'],
+                    correct: 0,
+                    explanation: 'النصف يساوي رُبعين، وربع + رُبعين = ثلاثة أرباع.'
+                  },
+                  {
+                    question: 'ما قيمة 50% من العدد 80؟',
+                    options: ['20', '40', '50', '60'],
+                    correct: 1,
+                    explanation: '50% تعادل النصف، ونصف العدد 80 هو 40.'
+                  },
+                  {
+                    question: 'أيُّ الكسور العشرية الآتية هو الأكبر؟',
+                    options: ['0.4', '0.65', '0.59', '0.09'],
+                    correct: 1,
+                    explanation: 'بمقارنة الأجزاء من عشرة: 6 في 0.65 أكبر من 5 في 0.59 و4 في 0.40.'
+                  },
+                  {
+                    question: 'يُكتب الكسر العشري 0.2 على صورة كسر اعتيادي في أبسط صورة:',
+                    options: ['خُمس (1 من 5)', 'نصف', 'رُبع', 'ثُلث'],
+                    correct: 0,
+                    explanation: '0.2 تعني 2 من 10، وبقسمة البسط والمقام على 2 تصبح 1 من 5 (خُمس).'
+                  }
+                ]
+              },
+              {
+                id: 'g6_math_algebra',
+                title: 'العبارات الجبرية والمعادلات والأنماط',
+                domain: 'مجال الرياضيات – الجبر',
+                questions: [
+                  {
+                    question: 'إذا كانت س = 6، فما قيمة العبارة: 2س + 3؟',
+                    options: ['11', '15', '18', '9'],
+                    correct: 1,
+                    explanation: 'نعوّض عن س بـ 6: (2 × 6) + 3 = 12 + 3 = 15.'
+                  },
+                  {
+                    question: 'ما حل المعادلة: ص + 9 = 20؟',
+                    options: ['ص = 11', 'ص = 29', 'ص = 9', 'ص = 12'],
+                    correct: 0,
+                    explanation: 'نطرح 9 من 20 لنحصل على ص = 11.'
+                  },
+                  {
+                    question: 'ما قيمة العبارة: 10 + 6 ÷ 2؟',
+                    options: ['8', '13', '16', '5'],
+                    correct: 1,
+                    explanation: 'نبدأ بالقسمة أولاً: 6 ÷ 2 = 3، ثم نجمع: 10 + 3 = 13.'
+                  },
+                  {
+                    question: 'العدد التالي في النمط: 3 ، 9 ، 27 ، ...... هو:',
+                    options: ['54', '81', '36', '63'],
+                    correct: 1,
+                    explanation: 'نضرب في 3 في كل خطوة: 27 × 3 = 81.'
+                  },
+                  {
+                    question: 'العبارة الجبرية التي تمثل «مجموع عدد ن و 7» هي:',
+                    options: ['ن − 7', 'ن + 7', '7ن', 'ن ÷ 7'],
+                    correct: 1,
+                    explanation: 'الجمع يُعبَّر عنه بإشارة (+)، إذن: ن + 7.'
+                  }
+                ]
+              },
+              {
+                id: 'g6_math_geo',
+                title: 'المساحة والحجم والإحصاء',
+                domain: 'مجال الرياضيات – الهندسة والإحصاء',
+                questions: [
+                  {
+                    question: 'مستطيل طوله 7 سم وعرضه 4 سم. ما مساحته؟',
+                    options: ['11 سم²', '22 سم²', '28 سم²', '14 سم²'],
+                    correct: 2,
+                    explanation: 'مساحة المستطيل = الطول × العرض = 7 × 4 = 28 سم².'
+                  },
+                  {
+                    question: 'ما المتوسط الحسابي للأعداد: 4 ، 6 ، 8؟',
+                    options: ['5', '6', '7', '18'],
+                    correct: 1,
+                    explanation: 'المتوسط الحسابي = (4 + 6 + 8) ÷ 3 = 18 ÷ 3 = 6.'
+                  },
+                  {
+                    question: 'حجم مكعب طول حرفه 3 سم يساوي:',
+                    options: ['9 سم³', '18 سم³', '27 سم³', '12 سم³'],
+                    correct: 2,
+                    explanation: 'حجم المكعب = 3 × 3 × 3 = 27 سم³.'
+                  },
+                  {
+                    question: 'مجموع قياسات زوايا المثلث يساوي:',
+                    options: ['90 درجة', '180 درجة', '270 درجة', '360 درجة'],
+                    correct: 1,
+                    explanation: 'مجموع الزوايا الداخلية لأي مثلث يساوي 180 درجة.'
+                  },
+                  {
+                    question: 'في كيس 4 كرات حمراء و 6 كرات زرقاء، احتمال سحب كرة حمراء عشوائياً هو:',
+                    options: ['4 من 10', '6 من 10', '4 من 6', '1 من 4'],
+                    correct: 0,
+                    explanation: 'مجموع الكرات 10، وعدد الكرات الحمراء 4، فالاحتمال 4 من 10.'
+                  }
+                ]
+              }
+            ]
+          },
+          science6: {
+            id: 'science6',
+            title: 'العلوم',
+            icon: '🔬',
+            description: 'علوم الحياة، العلوم الفيزيائية، علوم الأرض والفضاء',
+            skills: [
+              {
+                id: 'g6_sci_life',
+                title: 'الخلايا والأنظمة البيئية ووظائف الكائنات',
+                domain: 'مجال العلوم – علوم الحياة',
+                questions: [
+                  {
+                    question: 'تحدث عملية البناء الضوئي في النبات بشكل رئيس داخل:',
+                    options: ['البلاستيدات الخضراء', 'الجذور العميقة', 'اللحاء فقط', 'الزهور الجافة'],
+                    correct: 0,
+                    explanation: 'تمتص البلاستيدات الخضراء الطاقة الضوئية وتساعد النبات في صنع غذائه.'
+                  },
+                  {
+                    question: 'في السلسلة الغذائية: (نبات ← جرادة ← طائر)، تُعدُّ الجرادة:',
+                    options: ['مُنتِجاً', 'مستهلكاً', 'مُحلِّلاً', 'تربة'],
+                    correct: 1,
+                    explanation: 'النبات مُنتِج، والجرادة التي تتغذى عليه مستهلك.'
+                  },
+                  {
+                    question: 'ما الوظيفة الأساسية للقلب في الجهاز الدوراني؟',
+                    options: ['ضخ الدم إلى جميع أجزاء الجسم', 'هضم الطعام', 'إنتاج الصوت', 'تخزين الهواء'],
+                    correct: 0,
+                    explanation: 'يعمل القلب كمضخة تدفع الدم محملاً بالأكسجين والغذاء إلى أنحاء الجسم.'
+                  },
+                  {
+                    question: 'أيُّ التراكيب الآتية يوجد في الخلية النباتية ولا يوجد في الخلية الحيوانية؟',
+                    options: ['الجدار الخلوي', 'النواة', 'السيتوبلازم', 'الغشاء البلازمي'],
+                    correct: 0,
+                    explanation: 'الجدار الخلوي يحيط بالخلية النباتية ويعطيها شكلاً ودعامة إضافية.'
+                  },
+                  {
+                    question: 'تُسمّى الكائنات التي تحلل بقايا الكائنات الميتة وتعيد المواد للتربة:',
+                    options: ['المُحلِّلات', 'المنتجات', 'الآكلات اللحوم', 'المفترسات'],
+                    correct: 0,
+                    explanation: 'المُحلِّلات مثل بعض الفطريات والبكتيريا تحلل المواد العضوية وتعيد عناصرها للبيئة.'
+                  }
+                ]
+              },
+              {
+                id: 'g6_sci_matter',
+                title: 'المادة وتغيراتها والطاقة والقوى',
+                domain: 'مجال العلوم – الفيزياء والكيمياء',
+                questions: [
+                  {
+                    question: 'أيُّ مما يأتي يُعدُّ تغيراً كيميائياً؟',
+                    options: ['انصهار مكعب ثلج', 'احتراق خشب وتحوله إلى رماد', 'تقطيع ورقة', 'إذابة ملح في ماء'],
+                    correct: 1,
+                    explanation: 'الاحتراق ينتج عنه مواد جديدة تختلف في خصائصها عن الخشب الأصلي، لذا هو تغير كيميائي.'
+                  },
+                  {
+                    question: 'القوة التي تعيق حركة الأجسام المتلامسة وتولّد حرارة هي:',
+                    options: ['الاحتكاك', 'الجاذبية', 'المغناطيسية', 'الطفو'],
+                    correct: 0,
+                    explanation: 'قوة الاحتكاك تنشأ بين السطوح المتلامسة وتعاكس اتجاه الحركة.'
+                  },
+                  {
+                    question: 'أيُّ المواد الآتية يُعدُّ موصلاً جيداً للكهرباء؟',
+                    options: ['النحاس', 'المطاط', 'الخشب الجاف', 'البلاستيك'],
+                    correct: 0,
+                    explanation: 'النحاس فلز موصل جيد للتيار الكهربائي، لذلك يُستخدم في الأسلاك.'
+                  },
+                  {
+                    question: 'في المصباح الكهربائي، تتحول الطاقة الكهربائية إلى طاقة:',
+                    options: ['ضوئية وحرارية', 'كيميائية فقط', 'نووية', 'مغناطيسية فقط'],
+                    correct: 0,
+                    explanation: 'ينتج المصباح ضوءاً وحرارة عند مرور التيار الكهربائي فيه.'
+                  },
+                  {
+                    question: 'تُقاس الكتلة عادةً بوحدة:',
+                    options: ['الكيلوجرام', 'المتر', 'اللتر', 'الثانية'],
+                    correct: 0,
+                    explanation: 'الكيلوجرام (كجم) من وحدات قياس الكتلة المعتمدة.'
+                  }
+                ]
+              },
+              {
+                id: 'g6_sci_earth',
+                title: 'الأرض والفضاء والظواهر الطبيعية',
+                domain: 'مجال العلوم – الأرض والفضاء',
+                questions: [
+                  {
+                    question: 'ينتج تعاقب الليل والنهار بشكل مباشر عن:',
+                    options: ['دوران الأرض حول محورها', 'دوران القمر حول الأرض', 'كسوف الشمس', 'فصول السنة'],
+                    correct: 0,
+                    explanation: 'دوران الأرض حول محورها يجعل جزءاً منها مواجهاً للشمس (نهاراً) والآخر بعيداً عنها (ليلاً).'
+                  },
+                  {
+                    question: 'تحول بخار الماء في الجو إلى قطرات ماء لتكوين الغيوم يُسمّى:',
+                    options: ['التكثف', 'التبخر', 'التجمد', 'الترسب'],
+                    correct: 0,
+                    explanation: 'التكثف هو تحول المادة من الحالة الغازية إلى السائلة عند التبريد.'
+                  },
+                  {
+                    question: 'أيُّ الكواكب الآتية يُعدُّ أكبر كواكب المجموعة الشمسية؟',
+                    options: ['المشتري', 'عطارد', 'المريخ', 'الزهرة'],
+                    correct: 0,
+                    explanation: 'المشتري هو أكبر كواكب النظام الشمسي حجماً.'
+                  },
+                  {
+                    question: 'يُعدُّ ضوء الشمس مصدراً للطاقة:',
+                    options: ['المتجددة', 'غير المتجددة', 'النووية الأحفورية', 'النفطية'],
+                    correct: 0,
+                    explanation: 'الطاقة الشمسية من مصادر الطاقة المتجددة النظيفة.'
+                  },
+                  {
+                    question: 'تُسمّى الطبقة الغازية المحيطة بالأرض والتي تحتوي على الهواء:',
+                    options: ['الغلاف الجوي', 'اللب الداخلي', 'القشرة المحيطية', 'الوشاح السفلي'],
+                    correct: 0,
+                    explanation: 'الغلاف الجوي هو طبقة الغازات التي تحيط بالأرض وتنظم حرارتها وتوفر الأكسجين.'
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+
+      grade9: {
+        id: 'grade9',
+        title: 'الصف الثالث المتوسط',
+        stage: 'middle',
+        description: 'تدريبات متقدمة في القراءة (لغتي) والرياضيات والعلوم لطلاب الصف الثالث المتوسط',
+        subjects: {
+          reading9: {
+            id: 'reading9',
+            title: 'القراءة (لغتي)',
+            icon: '🖋️',
+            description: 'المفردات والدلالات، التحليل والاستنتاج، التقويم والنقد',
+            skills: [
+              {
+                id: 'g9_read_analysis',
+                title: 'الفهم القرائي والتحليل النصي',
+                domain: 'مجال لغتي – التحليل والاستنتاج',
+                questions: [
+                  {
+                    question: 'إذا استند الكاتب في نصه إلى أرقام وإحصاءات وتجارب موثقة، فما السمة الغالبة على أسلوبه؟',
+                    options: ['الموضوعية والبرهان العلمي', 'المبالغة الخيالية', 'الغموض اللفظي', 'الارتجال العاطفي'],
+                    correct: 0,
+                    explanation: 'الاستناد إلى الأدلة والإحصاءات والتجارب يعزز الموضوعية والإقناع العقلي.'
+                  },
+                  {
+                    question: 'في عبارة: «أثمرَ التخطيطُ الدقيقُ عن إنجازٍ مبهرٍ في وقتٍ قياسي»، العلاقة بين التخطيط والإنجاز هي:',
+                    options: ['علاقة سبب ونتيجة', 'علاقة تضاد', 'علاقة استدراك', 'علاقة نفي'],
+                    correct: 0,
+                    explanation: 'التخطيط الدقيق هو السبب الذي أدى إلى تحقيق الإنجاز المبهر (النتيجة).'
+                  },
+                  {
+                    question: 'أيُّ العبارات الآتية تُعدُّ (رأياً) وليس (حقيقة)؟',
+                    options: [
+                      'المقال الأدبي أكثر تأثيراً في النفس من التقرير الإحصائي.',
+                      'يبلغ عدد شهور السنة الهجرية اثني عشر شهراً.',
+                      'تقع مكة المكرمة في منطقة مكة المكرمة بالمملكة.',
+                      'الماء النقي عديم اللون والرائحة في حالته الطبيعية.'
+                    ],
+                    correct: 0,
+                    explanation: 'المفاضلة بين تأثير المقال الأدبي والتقرير الإحصائي حكم تقديري يختلف باختلاف القراء.'
+                  },
+                  {
+                    question: 'ما الهدف الرئيس من تلخيص نص طويل في فقرة مركزة؟',
+                    options: [
+                      'إبراز الفكرة المحورية والعناصر الأساسية بوضوح وإيجاز',
+                      'حذف الفكرة الرئيسة والتركيز على التفاصيل الهامشية',
+                      'تغيير حقائق النص الأصلي',
+                      'إطالة النص بإضافة أمثلة غير واردة'
+                    ],
+                    correct: 0,
+                    explanation: 'التلخيص يختصر النص مع الحفاظ على فكرته المركزية ومضمونه الأساسي.'
+                  },
+                  {
+                    question: 'إذا وردت عبارة «لتحقيق الاستدامة البيئية» بعد جملة «طُوّرت تقنيات الري الحديث»، فما دلالتها؟',
+                    options: ['بيان الغاية والهدف', 'إظهار التناقض', 'السؤال والاستفهام', 'التحسر والندم'],
+                    correct: 0,
+                    explanation: 'لام التعليل في «لتحقيق» تفيد بيان الغاية والهدف من تطوير تقنيات الري.'
+                  }
+                ]
+              },
+              {
+                id: 'g9_read_rhetoric',
+                title: 'التذوق البلاغي والمفردات في السياق',
+                domain: 'مجال لغتي – البلاغة والمفردات',
+                questions: [
+                  {
+                    question: 'في قولنا: «الأمُّ مدرسةٌ»، نوع الصورة البيانية هو:',
+                    options: ['تشبيه بليغ', 'أسلوب نداء', 'أسلوب استفهام', 'تضاد'],
+                    correct: 0,
+                    explanation: 'جاء المشبّه (الأم) والمشبّه به (مدرسة) دون أداة تشبيه أو وجه شبه، وهو التشبيه البليغ.'
+                  },
+                  {
+                    question: 'في عبارة: «تبسّمَ الصباحُ بنوره»، الصورة البيانية هي:',
+                    options: ['استعارة مكنية', 'تشبيه مجمل', 'أسلوب تعجب', 'كناية عن عدد'],
+                    correct: 0,
+                    explanation: 'شُبِّه الصباح بإنسان يتبسم وحُذف المشبّه به (الإنسان) وبقي ما يدل عليه (تبسّم).'
+                  },
+                  {
+                    question: 'ما معنى الفعل (ضربَ) في جملة: «ضربَ الطالبُ أروعَ الأمثلةِ في المثابرة»؟',
+                    options: ['قدّمَ وبيّنَ', 'هدمَ وكسرَ', 'أغلقَ', 'سافرَ'],
+                    correct: 0,
+                    explanation: '«ضرب مثلاً أو مثالاً» في السياق العربي تعني قدّمه وأظهره.'
+                  },
+                  {
+                    question: 'أيُّ الأساليب الآتية يفيد التعجب؟',
+                    options: [
+                      'ما أروعَ الأمانةَ في المعاملة!',
+                      'أين تقع المكتبة العامة؟',
+                      'لا ترفعْ صوتَك أثناء الحديث.',
+                      'الاجتهادُ طريقُ التفوق.'
+                    ],
+                    correct: 0,
+                    explanation: '«ما أروعَ ...!» أسلوب تعجب قياسي يعبر عن الإعجاب والدهشة.'
+                  },
+                  {
+                    question: 'ما مرادف كلمة (يُثري) في عبارة: «يُثري الحوارُ البنّاءُ الأفكارَ»؟',
+                    options: ['يُغني ويزيد', 'يُفقر ويُضعف', 'يُعطّل', 'يُقصي'],
+                    correct: 0,
+                    explanation: 'أثرى الشيءَ أي أغناه وزاده جودةً وثراءً.'
+                  }
+                ]
+              }
+            ]
+          },
+          math9: {
+            id: 'math9',
+            title: 'الرياضيات',
+            icon: '📈',
+            description: 'الأعداد والعمليات، الجبر والدوال، الهندسة والقياس، الإحصاء والاحتمال',
+            skills: [
+              {
+                id: 'g9_math_linear',
+                title: 'المعادلات الخطية والميل والدوال',
+                domain: 'مجال الرياضيات – الجبر والدوال',
+                questions: [
+                  {
+                    question: 'ما حل المعادلة: 2س + 6 = 16؟',
+                    options: ['س = 5', 'س = 11', 'س = 10', 'س = 4'],
+                    correct: 0,
+                    explanation: 'نطرح 6 من الطرفين: 2س = 10، ثم نقسم على 2 فينتج س = 5.'
+                  },
+                  {
+                    question: 'في المعادلة الخطية ص = 3س − 4، ما قيمة المقطع الصادي؟',
+                    options: ['−4', '3', '4', '−3'],
+                    correct: 0,
+                    explanation: 'في الصيغة ص = م س + ب، يمثل (ب) المقطع الصادي وهو هنا −4.'
+                  },
+                  {
+                    question: 'ما ميل المستقيم المار بالنقطتين (1 ، 2) و (3 ، 6)؟',
+                    options: ['2', '4', '3', '1'],
+                    correct: 0,
+                    explanation: 'الميل = (6 − 2) ÷ (3 − 1) = 4 ÷ 2 = 2.'
+                  },
+                  {
+                    question: 'ما ناتج جمع الحدين المتشابهين: 5س + 3س؟',
+                    options: ['8س', '8س²', '15س', '2س'],
+                    correct: 0,
+                    explanation: 'نجمع المعاملات مع إبقاء المتغير كما هو: 5س + 3س = 8س.'
+                  },
+                  {
+                    question: 'إذا كانت د(س) = س² + 1، فما قيمة د(3)؟',
+                    options: ['10', '7', '9', '6'],
+                    correct: 0,
+                    explanation: 'نعوّض س = 3: د(3) = 3² + 1 = 9 + 1 = 10.'
+                  }
+                ]
+              },
+              {
+                id: 'g9_math_pythagoras',
+                title: 'نظرية فيثاغورس والهندسة والاحتمالات',
+                domain: 'مجال الرياضيات – الهندسة والاحتمال',
+                questions: [
+                  {
+                    question: 'في مثلث قائم الزاوية، طولا ضلعي القائمة 6 سم و 8 سم. ما طول الوتر؟',
+                    options: ['10 سم', '14 سم', '48 سم', '12 سم'],
+                    correct: 0,
+                    explanation: 'بحسب نظرية فيثاغورس: الوتر² = 6² + 8² = 36 + 64 = 100، إذن الوتر = 10 سم.'
+                  },
+                  {
+                    question: 'عند رمي مكعب أرقام مرقّم من 1 إلى 6 مرة واحدة، ما احتمال ظهور عدد زوجي؟',
+                    options: ['3 من 6 (النصف)', '2 من 6 (الثلث)', '1 من 6', '5 من 6'],
+                    correct: 0,
+                    explanation: 'الأعداد الزوجية هي {2، 4، 6} وعددها 3 من أصل 6 نواتج ممكنة.'
+                  },
+                  {
+                    question: 'مساحة دائرة نصف قطرها نق تُعطى بالصيغة:',
+                    options: ['ط × نق²', '2 × ط × نق', 'ط × نق', '2 × نق²'],
+                    correct: 0,
+                    explanation: 'قانون مساحة الدائرة هو ط مضروباً في مربع نصف القطر (ط نق²).'
+                  },
+                  {
+                    question: 'إذا تشابه مثلثان وكانت نسبة التشابه 1 : 3، وطول ضلع في الأول 4 سم، فطول الضلع المناظر له في الثاني يساوي:',
+                    options: ['12 سم', '7 سم', '8 سم', '16 سم'],
+                    correct: 0,
+                    explanation: 'نضرب طول الضلع المناظر في معامل التشابه 3: 4 × 3 = 12 سم.'
+                  },
+                  {
+                    question: 'مجموع قياسات الزوايا الداخلية لشكل رباعي يساوي:',
+                    options: ['360 درجة', '180 درجة', '90 درجة', '270 درجة'],
+                    correct: 0,
+                    explanation: 'مجموع زوايا أي شكل رباعي يساوي 360 درجة.'
+                  }
+                ]
+              }
+            ]
+          },
+          science9: {
+            id: 'science9',
+            title: 'العلوم',
+            icon: '⚛️',
+            description: 'علوم الحياة، العلوم الفيزيائية والكيميائية، علوم الأرض والفضاء',
+            skills: [
+              {
+                id: 'g9_sci_chem',
+                title: 'الذرة والجدول الدوري والتفاعلات الكيميائية',
+                domain: 'مجال العلوم – الكيمياء',
+                questions: [
+                  {
+                    question: 'تترتب العناصر في الجدول الدوري الحديث تصاعدياً بحسب:',
+                    options: ['العدد الذري', 'اللون', 'الحجم الظاهري فقط', 'حالة المادة'],
+                    correct: 0,
+                    explanation: 'يعتمد الجدول الدوري الحديث على ترتيب العناصر تصاعدياً وفق العدد الذري.'
+                  },
+                  {
+                    question: 'ينصُّ قانون حفظ الكتلة على أن كتلة المواد المتفاعلة في تفاعل كيميائي مغلق:',
+                    options: [
+                      'تساوي كتلة المواد الناتجة',
+                      'أكبر دائماً من كتلة النواتج',
+                      'أقل دائماً من كتلة النواتج',
+                      'تختفي كلياً بعد التفاعل'
+                    ],
+                    correct: 0,
+                    explanation: 'الكتلة لا تُفنى ولا تُستحدث في التفاعلات الكيميائية العادية، فتتساوى قبل التفاعل وبعده.'
+                  },
+                  {
+                    question: 'المحلول الذي تكون قيمة رقمه الهيدروجيني (pH) أقل من 7 يُصنَّف غالباً بأنه:',
+                    options: ['حمضي', 'قاعدي', 'متعادل تماماً عند 7', 'غاز نبيل'],
+                    correct: 0,
+                    explanation: 'المحاليل ذات الرقم الهيدروجيني الأقل من 7 هي محاليل حمضية.'
+                  },
+                  {
+                    question: 'تنشأ الرابطة الأيونية نتيجة:',
+                    options: [
+                      'التجاذب الكهربائي بين أيونات موجبة وأيونات سالبة',
+                      'انعدام الشحنات الكهربائية',
+                      'تبخر الماء',
+                      'تمدد المعادن بالحرارة'
+                    ],
+                    correct: 0,
+                    explanation: 'تتكون الرابطة الأيونية بفعل تجاذب الأيونات المختلفة في الشحنة (موجب وسالب).'
+                  },
+                  {
+                    question: 'الجسيم الذي يحمل شحنة سالبة ويدور حول نواة الذرة هو:',
+                    options: ['الإلكترون', 'البروتون', 'النيوترون', 'النواة'],
+                    correct: 0,
+                    explanation: 'الإلكترون جسيم سالب الشحنة يدور حول النواة في مجالات الطاقة.'
+                  }
+                ]
+              },
+              {
+                id: 'g9_sci_physics_bio',
+                title: 'الحركة والقوى والطاقة والوراثة',
+                domain: 'مجال العلوم – الفيزياء والأحياء',
+                questions: [
+                  {
+                    question: 'ينصُّ قانون نيوتن الأول على أن الجسم يبقى على حالته من سكون أو حركة منتظمة في خط مستقيم ما لم:',
+                    options: [
+                      'تؤثر فيه قوة محصلة غير متزنة',
+                      'تزداد كتلته',
+                      'يبرد جوه',
+                      'يتغير لونه'
+                    ],
+                    correct: 0,
+                    explanation: 'القوة المحصلة غير المتزنة هي التي تغيّر الحالة الحركية للجسم (القصور الذاتي).'
+                  },
+                  {
+                    question: 'عند سقوط جسم سقوطاً حراً نحو الأرض، تتحول طاقة الوضع الجاذبية تدريجياً إلى:',
+                    options: ['طاقة حركية', 'طاقة صوتية فقط', 'طاقة نووية', 'طاقة كيميائية'],
+                    correct: 0,
+                    explanation: 'مع نقصان الارتفاع تزداد السرعة فتتحول طاقة الوضع إلى طاقة حركية.'
+                  },
+                  {
+                    question: 'الجين الذي تظهر صفته عند وجود أليل واحد له على الأقل يُسمّى جيناً:',
+                    options: ['سائداً', 'متنحياً', 'خاملاً', 'مفقوداً'],
+                    correct: 0,
+                    explanation: 'الجين السائد يظهر أثره في الصفة الوراثية حتى بوجود أليل واحد سائد.'
+                  },
+                  {
+                    question: 'تُقاس السرعة عادةً بوحدة:',
+                    options: ['متر لكل ثانية', 'كيلوجرام', 'نيوتن', 'درجة مئوية'],
+                    correct: 0,
+                    explanation: 'السرعة هي المسافة المقطوعة خلال وحدة الزمن وتُقاس بمتر لكل ثانية.'
+                  },
+                  {
+                    question: 'تحدث معظم الزلازل والبراكين عند:',
+                    options: [
+                      'حدود الصفائح الأرضية',
+                      'الفضاء الخارجي',
+                      'قمة الغلاف الجوي',
+                      'مركز القمر'
+                    ],
+                    correct: 0,
+                    explanation: 'تفاعل وحركة الصفائح الأرضية عند حدودها يولّدان إجهادات تسبب الزلازل والبراكين.'
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    };
+
+    const NAFES_TARGETS = { reading3: 13, math3: 13, reading6: 14, math6: 21, science6: 33, reading9: 16, math9: 25, science9: 48 };
+    const SKILL_META = {
+      g3_read_vocab: { area: 'المفردات والدلالات', outcomeNo: 1, nafes: true },
+      g3_read_idea: { area: 'الفهم القرائي: الأفكار والمعلومات', outcomeNo: 4, nafes: true },
+      g3_read_explicit: { area: 'الفهم القرائي: الأفكار والمعلومات', outcomeNo: 5, nafes: true },
+      g3_math_place: { area: 'الأعداد والعمليات عليها', outcomeNo: 1, nafes: true },
+      g3_math_ops: { area: 'الأعداد والعمليات عليها', outcomeNo: 3, nafes: true },
+      g3_math_geo: { area: 'الهندسة والقياس', outcomeNo: 8, nafes: true },
+      g3_sci_living: { area: 'علوم الحياة', outcomeNo: 0, nafes: false },
+      g3_sci_matter_weather: { area: 'العلوم الفيزيائية', outcomeNo: 0, nafes: false },
+      g6_read_vocab: { area: 'المفردات والدلالات', outcomeNo: 1, nafes: true },
+      g6_read_inference: { area: 'الفهم القرائي: الأفكار والمعلومات', outcomeNo: 9, nafes: true },
+      g6_read_summary: { area: 'الفهم القرائي: التقويم وإبداء الرأي', outcomeNo: 13, nafes: true },
+      g6_math_percent: { area: 'الأعداد والعمليات عليها', outcomeNo: 7, nafes: true },
+      g6_math_algebra: { area: 'الجبر والتحليل', outcomeNo: 12, nafes: true },
+      g6_math_geo: { area: 'الهندسة والقياس', outcomeNo: 17, nafes: true },
+      g6_sci_life: { area: 'علوم الحياة', outcomeNo: 8, nafes: true },
+      g6_sci_matter: { area: 'العلوم الفيزيائية', outcomeNo: 13, nafes: true },
+      g6_sci_earth: { area: 'علوم الأرض والفضاء', outcomeNo: 26, nafes: true },
+      g9_read_analysis: { area: 'الفهم القرائي: التحليل والاستنتاج', outcomeNo: 9, nafes: true },
+      g9_read_rhetoric: { area: 'الفهم القرائي: التقويم والنقد', outcomeNo: 11, nafes: true },
+      g9_math_linear: { area: 'الجبر والتحليل', outcomeNo: 10, nafes: true },
+      g9_math_pythagoras: { area: 'الهندسة والقياس', outcomeNo: 15, nafes: true },
+      g9_sci_chem: { area: 'العلوم الفيزيائية', outcomeNo: 17, nafes: true },
+      g9_sci_physics_bio: { area: 'العلوم الفيزيائية', outcomeNo: 24, nafes: true }
+    };
+    const EXT_BY_SUBJECT = {
+      reading3: typeof EXT_G3_READING !== 'undefined' ? EXT_G3_READING : [],
+      math3: typeof EXT_G3_MATH !== 'undefined' ? EXT_G3_MATH : [],
+      reading6: typeof EXT_G6_READING !== 'undefined' ? EXT_G6_READING : [],
+      math6: typeof EXT_G6_MATH !== 'undefined' ? EXT_G6_MATH : [],
+      science6: typeof EXT_G6_SCIENCE !== 'undefined' ? EXT_G6_SCIENCE : [],
+      reading9: typeof EXT_G9_READING !== 'undefined' ? EXT_G9_READING : [],
+      math9: typeof EXT_G9_MATH !== 'undefined' ? EXT_G9_MATH : [],
+      science9: typeof EXT_G9_SCIENCE !== 'undefined' ? EXT_G9_SCIENCE : []
+    };
+    const EXTRA_QUESTIONS = typeof NAFES_EXTRA_QUESTIONS !== 'undefined' ? NAFES_EXTRA_QUESTIONS : {};
+    Object.values(PLATFORM_DATA).forEach(grade => {
+      Object.values(grade.subjects).forEach(subject => {
+        subject.skills.forEach(skill => {
+          if (SKILL_META[skill.id]) Object.assign(skill, SKILL_META[skill.id]);
+          if (EXTRA_QUESTIONS[skill.id]) skill.questions = skill.questions.concat(EXTRA_QUESTIONS[skill.id]);
+        });
+        const extra = EXT_BY_SUBJECT[subject.id] || [];
+        extra.forEach(skill => {
+          if (!subject.skills.some(item => item.id === skill.id)) subject.skills.push(skill);
+        });
+        subject.skills.sort((a, b) => (a.outcomeNo || 99) - (b.outcomeNo || 99));
+      });
+    });
+
+    /**
+     * ============================================================================
+     * 2. إدارة الحالة والتخزين المحلي (LocalStorage) والتحديث الفوري
+     * ============================================================================
+     */
+    const STORAGE_KEY = 'durrah_nafs_v6_data';
+    const QUESTION_TIMER_SECONDS = 60;
+
+    let userState = {
+      points: 0,
+      stars: 0,
+      skills: {}
+    };
+
+    let viewState = {
+      screen: 'home', // 'home' | 'skills' | 'quiz' | 'result'
+      selectedGrade: 'grade3',
+      selectedSubject: null,
+      selectedSkill: null,
+      areaFilter: 'all',
+      indexGrade: 'grade3',
+      indexSubject: 'reading3',
+      indexArea: 'all',
+      timerEnabled: false,
+      lastResult: null,
+      quiz: {
+        index: 0,
+        correctCount: 0,
+        sessionPoints: 0,
+        answered: false,
+        chosenOption: null,
+        timeLeft: QUESTION_TIMER_SECONDS,
+        intervalId: null
+      }
+    };
+
+    function loadSavedState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          userState = {
+            points: Number(parsed.points) || 0,
+            stars: Number(parsed.stars) || 0,
+            skills: parsed.skills && typeof parsed.skills === 'object' ? parsed.skills : {}
+          };
+        }
+      } catch (err) {
+        console.warn('تعذر قراءة بيانات التقدم من LocalStorage:', err);
+      }
+      renderLiveStatsBar(false);
+    }
+
+    function persistState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(userState));
+      } catch (err) {
+        console.warn('تعذر حفظ بيانات التقدم في LocalStorage:', err);
+      }
+    }
+
+    function computeLevel(points) {
+      if (points >= 300) {
+        return {
+          name: 'ذهبي',
+          icon: '🥇',
+          badgeStyle: 'bg-navy text-gold-bright border-gold',
+          nextText: 'وصلت إلى المستوى الذهبي المتميز!'
+        };
+      }
+      if (points >= 120) {
+        return {
+          name: 'فضي',
+          icon: '🥈',
+          badgeStyle: 'bg-gold-pale text-navy border-gold',
+          nextText: `تبقّى ${300 - points} نقطة للوصول إلى المستوى الذهبي`
+        };
+      }
+      return {
+        name: 'برونزي',
+        icon: '🥉',
+        badgeStyle: 'bg-gold-pale text-navy border-gold/70',
+        nextText: `تبقّى ${120 - points} نقطة للوصول إلى المستوى الفضي`
+      };
+    }
+
+    function renderLiveStatsBar(pulse) {
+      const level = computeLevel(userState.points);
+      const ptsEl = document.getElementById('stat-points');
+      const starsEl = document.getElementById('stat-stars');
+      const lvlEl = document.getElementById('stat-level');
+      const barEl = document.getElementById('live-stats-bar');
+
+      if (ptsEl) ptsEl.textContent = userState.points;
+      if (starsEl) starsEl.textContent = userState.stars;
+      if (lvlEl) {
+        lvlEl.className = `text-xs sm:text-sm font-extrabold px-2.5 py-0.5 rounded border ${level.badgeStyle}`;
+        lvlEl.textContent = `${level.icon} ${level.name}`;
+      }
+
+      if (pulse && barEl) {
+        barEl.classList.remove('pulse-gold-once');
+        void barEl.offsetWidth;
+        barEl.classList.add('pulse-gold-once');
+      }
+    }
+
+    /**
+     * ============================================================================
+     * 3. التنقل وعرض الشاشات
+     * ============================================================================
+     */
+    function stopTimer() {
+      if (viewState.quiz.intervalId) {
+        clearInterval(viewState.quiz.intervalId);
+        viewState.quiz.intervalId = null;
+      }
+    }
+
+    function navigateTo(screen, params = {}) {
+      stopTimer();
+      viewState.screen = screen;
+      if (params.grade) viewState.selectedGrade = params.grade;
+      if (params.subject) {
+        viewState.selectedSubject = params.subject;
+        viewState.areaFilter = 'all';
+      }
+      if (params.skill) viewState.selectedSkill = params.skill;
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      renderScreen();
+    }
+
+    function renderScreen() {
+      const container = document.getElementById('app-container');
+      if (!container) return;
+
+      if (viewState.screen === 'home') {
+        container.innerHTML = buildHomeScreen();
+      } else if (viewState.screen === 'skills') {
+        container.innerHTML = buildSkillsScreen();
+      } else if (viewState.screen === 'quiz') {
+        container.innerHTML = buildQuizScreen();
+        startTimerIfEnabled();
+      } else if (viewState.screen === 'result') {
+        container.innerHTML = buildResultScreen();
+      }
+    }
+
+    /**
+     * ============================================================================
+     * 4. الصفحة الرئيسية (المرحلة الابتدائية والمتوسطة ثم المواد)
+     * ============================================================================
+     */
+    function selectGradeCard(gradeId) {
+      viewState.selectedGrade = gradeId;
+      if (gradeId === "grade6" && typeof enterG6 === "function") {
+        enterG6();
+        return;
+      }
+      viewState.screen = "home";
+      renderScreen();
+    }
+
+    function buildHomeScreen() {
+      const activeGrade = PLATFORM_DATA[viewState.selectedGrade] || PLATFORM_DATA.grade3;
+      const subjects = Object.values(activeGrade.subjects);
+      const primaryGrades = [PLATFORM_DATA.grade3, PLATFORM_DATA.grade6];
+      const middleGrades = [PLATFORM_DATA.grade9];
+
+      const renderGradeItem = (grade) => {
+        const selected = grade.id === activeGrade.id;
+        return `
+          <button onclick="selectGradeCard('${grade.id}')"
+                  class="text-right p-5 rounded-xl border transition-all flex items-start justify-between gap-4 shadow-card
+                  ${selected
+                    ? 'bg-navy text-gold-bright border-gold ring-2 ring-gold/40'
+                    : 'bg-ivory-card hover:bg-ivory-dark/70 text-navy border-gold/80 hover:border-gold'}">
+            <div class="space-y-1.5">
+              <h4 class="font-display font-bold text-xl sm:text-2xl ${selected ? 'text-gold-bright' : 'text-navy'}">
+                ${grade.title}
+              </h4>
+              <p class="text-xs sm:text-sm leading-relaxed ${selected ? 'text-gold-bright/90' : 'text-navy/75'}">
+                ${grade.description}
+              </p>
+            </div>
+            <span class="w-7 h-7 rounded-md border flex items-center justify-center shrink-0 mt-1 text-sm font-extrabold
+              ${selected ? 'border-gold-bright bg-gold text-navy' : 'border-gold/70 bg-ivory text-navy'}">
+              ${selected ? '✓' : ''}
+            </span>
+          </button>
+        `;
+      };
+
+      const subjectGridClass = subjects.length === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-2 lg:grid-cols-3';
+
+      return `
+        <div class="space-y-9 fade-slide-in">
+
+          <!-- قسم المرحلة الابتدائية -->
+          <section class="space-y-4">
+            <div class="text-center sm:text-right">
+              <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy">المرحلة الابتدائية</h2>
+              <div class="gold-divider-start" aria-hidden="true">
+                <span class="text-xs text-gold">◆</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              ${primaryGrades.map(renderGradeItem).join('')}
+            </div>
+          </section>
+
+          <!-- قسم المرحلة المتوسطة -->
+          <section class="space-y-4">
+            <div class="text-center sm:text-right">
+              <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy">المرحلة المتوسطة</h2>
+              <div class="gold-divider-start" aria-hidden="true">
+                <span class="text-xs text-gold">◆</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              ${middleGrades.map(renderGradeItem).join('')}
+            </div>
+          </section>
+
+          <!-- مواد الصف المختار -->
+          <section class="space-y-4 pt-1">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="font-display font-bold text-2xl text-navy">
+                  مواد <span class="text-gold">${activeGrade.title}</span>
+                </h3>
+                <div class="gold-divider-start" aria-hidden="true">
+                  <span class="text-xs text-gold">◆</span>
+                </div>
+              </div>
+              <span class="text-xs font-bold bg-ivory-card border border-gold/70 text-navy px-3 py-1.5 rounded-lg">
+                ${subjects.length} مواد
+              </span>
+            </div>
+
+            <div class="grid grid-cols-1 ${subjectGridClass} gap-5">
+              ${subjects.map(subj => {
+                const avg = Math.round(
+                  subj.skills.reduce((acc, sk) => acc + (userState.skills[sk.id]?.percent || 0), 0) / subj.skills.length
+                );
+                const mastered = subj.skills.filter(sk => (userState.skills[sk.id]?.percent || 0) >= 80).length;
+
+                return `
+                  <div onclick="navigateTo('skills', { grade: '${activeGrade.id}', subject: '${subj.id}' })"
+                       role="button" tabindex="0"
+                       class="cursor-pointer group bg-ivory-card rounded-xl border border-gold/85 hover:border-gold p-5 shadow-card hover:shadow-gold transition-all flex flex-col justify-between gap-5">
+                    <div class="space-y-3">
+                      <div class="flex items-center justify-between">
+                        <div class="w-12 h-12 rounded-lg bg-navy text-gold border border-gold text-2xl flex items-center justify-center transition-transform group-hover:scale-105">
+                          ${subj.icon}
+                        </div>
+                        <span class="text-xs font-bold bg-gold-pale text-navy border border-gold/60 px-3 py-1 rounded">
+                          ${subj.skills.length} مهارات
+                        </span>
+                      </div>
+                      <div>
+                        <h4 class="font-display font-bold text-2xl text-navy group-hover:text-gold transition-colors">
+                          ${subj.title}
+                        </h4>
+                        <p class="text-xs sm:text-sm text-navy/75 mt-1 leading-relaxed">
+                          ${subj.description}
+                        </p>
+                        ${subj.id === 'science3' ? '<span class="inline-block mt-2 text-[11px] font-bold bg-gold-pale text-navy border border-gold/60 px-2.5 py-1 rounded">إثرائي – اختبار نافس للصف الثالث يشمل القراءة والرياضيات فقط</span>' : ''}
+                      </div>
+                    </div>
+
+                    <div class="space-y-2.5 pt-3 border-t border-gold/30">
+                      <div class="flex items-center justify-between text-xs font-bold text-navy">
+                        <span>المتقن: ${mastered} من ${subj.skills.length}</span>
+                        <span>${avg}%</span>
+                      </div>
+                      <div class="w-full h-2 bg-ivory-dark rounded-full overflow-hidden border border-gold/30">
+                        <div class="h-full bg-gold rounded-full transition-all duration-500" style="width: ${avg}%"></div>
+                      </div>
+                      <div class="pt-1">
+                        <span class="btn-primary-gold w-full inline-flex items-center justify-center gap-2 font-extrabold py-2.5 rounded-lg text-sm">
+                          <span>عرض المهارات</span>
+                          <span>←</span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </section>
+
+        </div>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * 5. شاشة المهارات (نسبة الإتقان والنجوم + مؤقت 60 ثانية اختياري + بدء التدريب)
+     * ============================================================================
+     */
+    function toggleQuestionTimer() {
+      viewState.timerEnabled = !viewState.timerEnabled;
+      renderScreen();
+    }
+
+    function buildSkillsScreen() {
+      const grade = PLATFORM_DATA[viewState.selectedGrade] || PLATFORM_DATA.grade3;
+      const subjects = Object.values(grade.subjects);
+      const subject = grade.subjects[viewState.selectedSubject] || subjects[0];
+      viewState.selectedSubject = subject.id;
+
+      return `
+        <div class="space-y-6 fade-slide-in">
+
+          <!-- شريط العودة وخيار المؤقت الاختياري (60 ثانية لكل سؤال) -->
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <button onclick="navigateTo('home')"
+                    class="btn-secondary-gold inline-flex items-center gap-2 font-bold px-4 py-2 rounded-lg text-sm">
+              <span>→</span>
+              <span>العودة إلى الصفوف والمواد</span>
+            </button>
+
+            <div class="bg-ivory-card border border-gold rounded-lg px-4 py-2 flex items-center gap-3 shadow-card">
+              <span class="text-xs sm:text-sm font-bold text-navy">
+                ⏱️ مؤقت اختياري (${QUESTION_TIMER_SECONDS} ثانية لكل سؤال):
+              </span>
+              <button onclick="toggleQuestionTimer()"
+                      class="px-3 py-1 rounded-md text-xs font-extrabold transition
+                      ${viewState.timerEnabled
+                        ? 'bg-navy text-gold-bright border border-gold'
+                        : 'btn-secondary-gold'}">
+                ${viewState.timerEnabled ? 'مُفعّل ✓' : 'مُغلق'}
+              </button>
+            </div>
+          </div>
+
+          <!-- تبويبات مواد الصف -->
+          <div class="flex flex-wrap items-center gap-2">
+            ${subjects.map(sub => {
+              const isCur = sub.id === subject.id;
+              return `
+                <button onclick="navigateTo('skills', { grade: '${grade.id}', subject: '${sub.id}' })"
+                        class="px-4 py-2 rounded-lg font-bold text-xs sm:text-sm border transition flex items-center gap-2
+                        ${isCur
+                          ? 'bg-navy text-gold-bright border-gold shadow-card'
+                          : 'bg-ivory-card text-navy hover:bg-gold-pale/60 border-gold/75'}">
+                  <span>${sub.icon}</span>
+                  <span>${sub.title}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          <!-- عنوان المادة والفاصل الذهبي -->
+          <div class="bg-navy text-ivory rounded-xl p-6 border border-gold shadow-card flex items-center gap-4">
+            <div class="w-14 h-14 rounded-lg bg-navy-dark border border-gold text-gold text-3xl flex items-center justify-center shrink-0">
+              ${subject.icon}
+            </div>
+            <div>
+              <span class="text-xs font-bold text-gold block">${grade.title}</span>
+              <h2 class="font-display font-bold text-2xl sm:text-3xl text-ivory">مهارات ${subject.title}</h2>
+              <div class="gold-divider-start" aria-hidden="true">
+                <span class="text-xs text-gold">◆</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- قائمة المهارات مجمعة حسب المجال -->
+          ${(() => {
+            const areas = [...new Set(subject.skills.map(skill => skill.area || skill.domain || 'مهارات'))];
+            const filter = viewState.areaFilter;
+            return `
+              <div class="flex flex-wrap gap-2">
+                <button onclick="setAreaFilter('all')" class="px-3 py-1.5 rounded-lg text-xs font-bold border ${filter === 'all' ? 'bg-navy text-gold-bright border-gold' : 'bg-ivory-card text-navy border-gold/70'}">الكل</button>
+                ${areas.map(area => `<button onclick="setAreaFilter('${area.replace(/'/g, '')}')" class="px-3 py-1.5 rounded-lg text-xs font-bold border ${filter === area ? 'bg-navy text-gold-bright border-gold' : 'bg-ivory-card text-navy border-gold/70'}">${area}</button>`).join('')}
+              </div>
+              <div class="space-y-3">
+                ${areas.filter(area => filter === 'all' || filter === area).map(area => {
+                  const list = subject.skills.filter(skill => (skill.area || skill.domain) === area).sort((a, b) => (a.outcomeNo || 99) - (b.outcomeNo || 99));
+                  const masteredCount = list.filter(skill => (userState.skills[skill.id]?.percent || 0) >= 80).length;
+                  return `
+                    <details open class="bg-ivory-card rounded-xl border border-gold/80 shadow-card">
+                      <summary class="cursor-pointer px-4 py-3 font-bold text-navy flex items-center justify-between">
+                        <span>${area}</span>
+                        <span class="text-xs">${list.length} مهارات • المتقن ${masteredCount}</span>
+                      </summary>
+                      <div class="grid grid-cols-1 gap-4 p-4">
+                        ${list.map(skill => {
+                          const st = userState.skills[skill.id] || { bestScore: 0, total: skill.questions.length, percent: 0, stars: 0, attempts: 0 };
+                          const mastered = st.percent >= 80;
+                          return `
+                            <div class="bg-ivory rounded-xl border ${mastered ? 'border-emerald-700/60' : 'border-gold/85'} p-5 shadow-card flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                              <div class="space-y-2 flex-grow">
+                                <div class="flex flex-wrap items-center gap-2">
+                                  <span class="text-xs font-bold bg-gold-pale text-navy border border-gold/60 px-2.5 py-0.5 rounded">${skill.outcomeNo ? 'مهارة ' + skill.outcomeNo : 'إثرائي'}</span>
+                                  <span class="text-xs text-navy/70 font-medium">${skill.area || skill.domain}</span>
+                                  ${mastered ? '<span class="text-xs font-bold bg-emerald-100 text-emerald-900 border border-emerald-500/40 px-2.5 py-0.5 rounded">✓ مُتقَنة</span>' : st.attempts > 0 ? '<span class="text-xs font-bold bg-amber-100 text-amber-900 border border-amber-500/40 px-2.5 py-0.5 rounded">بحاجة لمراجعة</span>' : ''}
+                                </div>
+                                <h3 class="font-display font-bold text-xl sm:text-2xl text-navy">${skill.title}</h3>
+                                <div class="flex flex-wrap items-center gap-4 pt-1">
+                                  <div class="flex items-center gap-1 text-base">${[1, 2, 3].map(n => `<span class="${n <= st.stars ? 'text-gold' : 'text-navy/20'}">★</span>`).join('')}</div>
+                                  <span class="text-xs font-extrabold text-navy">${st.percent}%</span>
+                                  <span class="text-xs text-navy/75 font-bold">${st.attempts > 0 ? `أفضل نتيجة: ${st.bestScore} من ${skill.questions.length}` : `${skill.questions.length} أسئلة`}</span>
+                                </div>
+                              </div>
+                              <button onclick="beginSkillQuiz('${skill.id}')" class="btn-primary-gold shrink-0 font-extrabold px-6 py-3 rounded-lg text-sm">بدء التدريب ←</button>
+                            </div>`;
+                        }).join('')}
+                      </div>
+                    </details>`;
+                }).join('')}
+              </div>`;
+          })()}
+
+        </div>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * 6. شاشة التدريب (سؤال X من 5 + 4 خيارات + تصحيح فوري وشرح + تحديث فوري)
+     * ============================================================================
+     */
+    function setAreaFilter(area) {
+      viewState.areaFilter = area;
+      renderScreen();
+    }
+
+    function openIndexModal() {
+      document.getElementById('index-modal').classList.remove('hidden');
+      renderIndexModal();
+    }
+
+    function closeIndexModal() {
+      document.getElementById('index-modal').classList.add('hidden');
+    }
+
+    function setIndex(field, value) {
+      viewState[field] = value;
+      if (field === 'indexGrade') {
+        const grade = PLATFORM_DATA[value];
+        viewState.indexSubject = Object.keys(grade.subjects)[0];
+        viewState.indexArea = 'all';
+      }
+      if (field === 'indexSubject') viewState.indexArea = 'all';
+      renderIndexModal();
+    }
+
+    function renderIndexModal() {
+      const body = document.getElementById('index-modal-body');
+      const grade = PLATFORM_DATA[viewState.indexGrade] || PLATFORM_DATA.grade3;
+      const subject = grade.subjects[viewState.indexSubject] || Object.values(grade.subjects)[0];
+      const areas = [...new Set(subject.skills.map(skill => skill.area || skill.domain || 'مهارات'))];
+      const skills = subject.skills
+        .filter(skill => viewState.indexArea === 'all' || (skill.area || skill.domain) === viewState.indexArea)
+        .sort((a, b) => (a.outcomeNo || 99) - (b.outcomeNo || 99));
+      const covered = new Set(subject.skills.filter(skill => skill.nafes && skill.outcomeNo).map(skill => skill.outcomeNo)).size;
+      const target = NAFES_TARGETS[subject.id] || subject.skills.filter(skill => skill.nafes).length;
+      const pct = target ? Math.min(100, Math.round((covered / target) * 100)) : 0;
+      body.innerHTML = `
+        <div class="flex flex-wrap gap-2">
+          <select onchange="setIndex('indexGrade', this.value)" class="rounded-lg border border-gold px-3 py-2">
+            ${Object.values(PLATFORM_DATA).map(item => `<option value="${item.id}" ${item.id === grade.id ? 'selected' : ''}>${item.title}</option>`).join('')}
+          </select>
+          <select onchange="setIndex('indexSubject', this.value)" class="rounded-lg border border-gold px-3 py-2">
+            ${Object.values(grade.subjects).map(item => `<option value="${item.id}" ${item.id === subject.id ? 'selected' : ''}>${item.title}</option>`).join('')}
+          </select>
+        </div>
+        <div class="bg-ivory-card border border-gold rounded-xl p-4">
+          <p class="font-bold text-navy">المهارات المغطاة: ${covered} من ${target}</p>
+          <div class="mt-2 h-2 bg-ivory-dark rounded-full overflow-hidden border border-gold/30"><div class="h-full bg-gold" style="width:${pct}%"></div></div>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="setIndex('indexArea', 'all')" class="px-3 py-1.5 rounded-lg text-xs font-bold border ${viewState.indexArea === 'all' ? 'bg-navy text-gold-bright border-gold' : 'bg-ivory-card border-gold/70'}">الكل</button>
+          ${areas.map(area => `<button onclick="setIndex('indexArea', '${area.replace(/'/g, '')}')" class="px-3 py-1.5 rounded-lg text-xs font-bold border ${viewState.indexArea === area ? 'bg-navy text-gold-bright border-gold' : 'bg-ivory-card border-gold/70'}">${area}</button>`).join('')}
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-right">
+            <thead><tr class="text-navy"><th class="p-2">الرقم</th><th class="p-2">المهارة</th><th class="p-2">المجال</th><th class="p-2">عدد الأسئلة</th><th class="p-2">إتقان الطالب</th><th class="p-2"></th></tr></thead>
+            <tbody>
+              ${skills.map(skill => {
+                const st = userState.skills[skill.id] || { percent: 0 };
+                return `<tr class="border-t border-gold/30"><td class="p-2">${skill.outcomeNo || '—'}</td><td class="p-2">${skill.title}</td><td class="p-2">${skill.area || skill.domain || ''}</td><td class="p-2">${skill.questions.length}</td><td class="p-2">${st.percent || 0}%</td><td class="p-2"><button onclick="practiceFromIndex('${grade.id}', '${subject.id}', '${skill.id}')" class="btn-primary-gold px-3 py-1.5 rounded-lg text-xs font-bold">تدرّب</button></td></tr>`;
+              }).join('')}
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-navy/70">القائمة مبنية على وثيقة نواتج التعلم للاختبارات الوطنية المنشورة للعموم، والأسئلة من إعداد دُرّة السجلات</p>`;
+    }
+
+    function practiceFromIndex(gradeId, subjectId, skillId) {
+      closeIndexModal();
+      viewState.selectedGrade = gradeId;
+      viewState.selectedSubject = subjectId;
+      beginSkillQuiz(skillId);
+    }
+
+    function beginSkillQuiz(skillId) {
+      viewState.selectedSkill = skillId;
+      viewState.quiz = {
+        index: 0,
+        correctCount: 0,
+        sessionPoints: 0,
+        answered: false,
+        chosenOption: null,
+        timeLeft: QUESTION_TIMER_SECONDS,
+        intervalId: null
+      };
+      navigateTo('quiz');
+    }
+
+    function getActiveSkill() {
+      return PLATFORM_DATA[viewState.selectedGrade]
+        .subjects[viewState.selectedSubject]
+        .skills.find(s => s.id === viewState.selectedSkill);
+    }
+
+    function startTimerIfEnabled() {
+      stopTimer();
+      if (!viewState.timerEnabled || viewState.quiz.answered) return;
+
+      viewState.quiz.intervalId = setInterval(() => {
+        viewState.quiz.timeLeft -= 1;
+        const timerText = document.getElementById('question-countdown');
+        if (timerText) {
+          timerText.textContent = `${viewState.quiz.timeLeft} ث`;
+          if (viewState.quiz.timeLeft <= 10) {
+            timerText.parentElement.classList.add('bg-red-100', 'text-red-800', 'border-red-500');
+          }
+        }
+        if (viewState.quiz.timeLeft <= 0) {
+          stopTimer();
+          if (!viewState.quiz.answered) {
+            viewState.quiz.answered = true;
+            viewState.quiz.chosenOption = -1;
+            renderScreen();
+          }
+        }
+      }, 1000);
+    }
+
+    function handleOptionSelect(optIdx) {
+      if (viewState.quiz.answered) return;
+      stopTimer();
+
+      const skill = getActiveSkill();
+      const totalQ = skill.questions.length;
+      const question = skill.questions[viewState.quiz.index];
+      const isCorrect = optIdx === question.correct;
+
+      viewState.quiz.answered = true;
+      viewState.quiz.chosenOption = optIdx;
+
+      if (isCorrect) {
+        viewState.quiz.correctCount += 1;
+        const earned = viewState.timerEnabled ? 20 : 10;
+        viewState.quiz.sessionPoints += earned;
+        userState.points += earned;
+
+        const currentPct = Math.round((viewState.quiz.correctCount / totalQ) * 100);
+        let currentStars = 0;
+        if (currentPct >= 90) currentStars = 3;
+        else if (currentPct >= 70) currentStars = 2;
+        else if (currentPct >= 40) currentStars = 1;
+
+        const prevSkill = userState.skills[skill.id] || {
+          bestScore: 0,
+          total: totalQ,
+          percent: 0,
+          stars: 0,
+          attempts: 0
+        };
+
+        if (currentStars > prevSkill.stars) {
+          userState.stars += (currentStars - prevSkill.stars);
+        }
+
+        userState.skills[skill.id] = {
+          ...prevSkill,
+          bestScore: Math.max(prevSkill.bestScore, viewState.quiz.correctCount),
+          total: totalQ,
+          percent: Math.max(prevSkill.percent, currentPct),
+          stars: Math.max(prevSkill.stars, currentStars)
+        };
+
+        persistState();
+        renderLiveStatsBar(true);
+      }
+
+      renderScreen();
+    }
+
+    function handleNextQuestion() {
+      const skill = getActiveSkill();
+      if (viewState.quiz.index + 1 < skill.questions.length) {
+        viewState.quiz.index += 1;
+        viewState.quiz.answered = false;
+        viewState.quiz.chosenOption = null;
+        viewState.quiz.timeLeft = QUESTION_TIMER_SECONDS;
+        renderScreen();
+      } else {
+        completeSkillQuiz();
+      }
+    }
+
+    function buildQuizScreen() {
+      const grade = PLATFORM_DATA[viewState.selectedGrade];
+      const subject = grade.subjects[viewState.selectedSubject];
+      const skill = getActiveSkill();
+      const qIdx = viewState.quiz.index;
+      const totalQ = skill.questions.length;
+      const q = skill.questions[qIdx];
+      const pct = Math.round(((qIdx + (viewState.quiz.answered ? 1 : 0)) / totalQ) * 100);
+      const letters = ['أ', 'ب', 'ج', 'د'];
+      const ptsValue = viewState.timerEnabled ? 20 : 10;
+
+      return `
+        <div class="max-w-3xl mx-auto space-y-5 fade-slide-in">
+
+          <!-- رأس التدريب -->
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <button onclick="navigateTo('skills')"
+                    class="btn-secondary-gold text-xs sm:text-sm font-bold px-3.5 py-2 rounded-lg">
+              → قائمة المهارات
+            </button>
+
+            <div class="text-center">
+              <span class="text-xs font-bold text-gold block">${grade.title} • ${subject.title}</span>
+              <h2 class="font-display font-bold text-lg sm:text-xl text-navy">${skill.title}</h2>
+            </div>
+
+            ${viewState.timerEnabled
+              ? `<div class="bg-ivory-card border border-gold text-navy font-extrabold px-3 py-1.5 rounded-lg text-xs sm:text-sm shadow-card flex items-center gap-1.5">
+                   <span>⏱️</span>
+                   <span id="question-countdown">${viewState.quiz.timeLeft} ث</span>
+                 </div>`
+              : `<span class="bg-gold-pale border border-gold/60 text-navy font-bold px-3 py-1.5 rounded-lg text-xs">
+                   سؤال ${qIdx + 1} من ${totalQ}
+                 </span>`}
+          </div>
+
+          <!-- مؤشر التقدم -->
+          <div class="bg-ivory-card p-3.5 rounded-xl border border-gold/80 shadow-card space-y-1.5">
+            <div class="flex items-center justify-between text-xs font-extrabold text-navy">
+              <span>سؤال ${qIdx + 1} من ${totalQ}</span>
+              <span>الصحيحة: ${viewState.quiz.correctCount} من ${totalQ}</span>
+            </div>
+            <div class="w-full h-2.5 bg-ivory-dark rounded-full overflow-hidden border border-gold/30">
+              <div class="h-full bg-gold rounded-full transition-all duration-300" style="width: ${pct}%"></div>
+            </div>
+          </div>
+
+          <!-- بطاقة السؤال والخيارات -->
+          <div class="bg-ivory-card rounded-xl border border-gold p-5 sm:p-7 shadow-card space-y-5">
+            ${q.passage ? `<div class="bg-ivory border border-gold/50 rounded-xl p-4 text-sm leading-8 font-['Tajawal'] text-navy">${q.passage}</div>` : ''}
+            <h3 class="font-display font-bold text-xl sm:text-2xl text-navy leading-relaxed">
+              ${q.question}
+            </h3>
+
+            <div class="space-y-3">
+              ${q.options.map((option, idx) => {
+                let rowCls = 'bg-ivory hover:bg-gold-pale/70 border-gold/75 text-navy';
+                let badgeCls = 'bg-ivory-card text-navy border-gold';
+                let mark = '';
+
+                if (viewState.quiz.answered) {
+                  if (idx === q.correct) {
+                    rowCls = 'bg-emerald-50 border-emerald-700 text-emerald-950 ring-1 ring-emerald-600/30';
+                    badgeCls = 'bg-emerald-700 text-white border-emerald-700';
+                    mark = '<span class="text-emerald-700 font-extrabold text-lg">✓</span>';
+                  } else if (idx === viewState.quiz.chosenOption) {
+                    rowCls = 'bg-red-50 border-red-600 text-red-950';
+                    badgeCls = 'bg-red-600 text-white border-red-600';
+                    mark = '<span class="text-red-600 font-extrabold text-lg">✕</span>';
+                  } else {
+                    rowCls = 'bg-ivory/50 border-gold/30 text-navy/45';
+                  }
+                }
+
+                return `
+                  <button onclick="handleOptionSelect(${idx})"
+                          ${viewState.quiz.answered ? 'disabled' : ''}
+                          class="w-full text-right p-4 rounded-lg border transition-all flex items-center justify-between gap-3 ${rowCls}
+                          ${!viewState.quiz.answered ? 'active:scale-[0.99] cursor-pointer' : 'cursor-default'}">
+                    <div class="flex items-center gap-3">
+                      <span class="w-8 h-8 rounded-md border font-extrabold text-sm flex items-center justify-center shrink-0 ${badgeCls}">
+                        ${letters[idx]}
+                      </span>
+                      <span class="font-bold text-sm sm:text-base">${option}</span>
+                    </div>
+                    ${mark}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            <!-- التصحيح الفوري والشرح المختصر -->
+            ${viewState.quiz.answered ? `
+              <div class="pt-2 space-y-4 fade-slide-in">
+                <div class="rounded-lg p-4 border ${
+                  viewState.quiz.chosenOption === q.correct
+                    ? 'bg-emerald-50/90 border-emerald-600/50 text-emerald-950'
+                    : 'bg-amber-50/90 border-gold text-navy'
+                }">
+                  <div class="flex items-center gap-2 font-extrabold text-sm sm:text-base mb-1">
+                    ${viewState.quiz.chosenOption === q.correct
+                      ? `<span>✓ إجابة صحيحة (<span dir="ltr" class="inline-block font-extrabold text-emerald-800">+${ptsValue}</span> نقطة)</span>`
+                      : viewState.quiz.chosenOption === -1
+                        ? '<span>⏱️ انتهى الوقت المخصص للسؤال</span>'
+                        : '<span>◆ إجابة غير صحيحة</span>'}
+                  </div>
+                  <p class="text-xs sm:text-sm leading-relaxed">
+                    <strong>شرح الإجابة الصحيحة:</strong> ${q.explanation}
+                  </p>
+                </div>
+
+                <button onclick="handleNextQuestion()"
+                        class="btn-primary-gold w-full font-extrabold py-3.5 rounded-lg text-base flex items-center justify-center gap-2">
+                  <span>${qIdx + 1 < totalQ ? 'السؤال التالي' : 'إنهاء وعرض النتيجة'}</span>
+                  <span>←</span>
+                </button>
+              </div>
+            ` : ''}
+          </div>
+
+        </div>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * 7. شاشة نهاية التدريب (النتيجة بصيغة «X من Y» + أعد المحاولة + المهارة التالية)
+     * ============================================================================
+     */
+    function completeSkillQuiz() {
+      const skill = getActiveSkill();
+      const totalQ = skill.questions.length;
+      const correctCount = viewState.quiz.correctCount;
+      const percent = Math.round((correctCount / totalQ) * 100);
+
+      let earnedStars = 0;
+      if (percent >= 90) earnedStars = 3;
+      else if (percent >= 70) earnedStars = 2;
+      else if (percent >= 40) earnedStars = 1;
+
+      const prev = userState.skills[skill.id] || {
+        bestScore: 0,
+        total: totalQ,
+        percent: 0,
+        stars: 0,
+        attempts: 0
+      };
+
+      userState.skills[skill.id] = {
+        bestScore: Math.max(prev.bestScore, correctCount),
+        total: totalQ,
+        percent: Math.max(prev.percent, percent),
+        stars: Math.max(prev.stars, earnedStars),
+        attempts: prev.attempts + 1
+      };
+
+      persistState();
+      renderLiveStatsBar(false);
+
+      viewState.lastResult = {
+        correctCount,
+        totalQ,
+        percent,
+        earnedStars,
+        sessionPoints: viewState.quiz.sessionPoints
+      };
+
+      navigateTo('result');
+    }
+
+    function buildResultScreen() {
+      const grade = PLATFORM_DATA[viewState.selectedGrade];
+      const subject = grade.subjects[viewState.selectedSubject];
+      const skill = getActiveSkill();
+      const res = viewState.lastResult;
+      const level = computeLevel(userState.points);
+
+      const idx = subject.skills.findIndex(s => s.id === skill.id);
+      const nextSkill = subject.skills[idx + 1] || null;
+
+      return `
+        <div class="max-w-2xl mx-auto fade-slide-in">
+          <div class="bg-ivory-card rounded-xl border border-gold p-6 sm:p-8 shadow-card text-center space-y-6">
+
+            <!-- النجوم -->
+            <div class="flex items-center justify-center gap-2 text-4xl sm:text-5xl">
+              ${[1, 2, 3].map(n => `
+                <span class="${n <= res.earnedStars ? 'text-gold' : 'text-navy/15'}">★</span>
+              `).join('')}
+            </div>
+
+            <!-- العنوان والفاصل الذهبي -->
+            <div class="space-y-2">
+              <span class="inline-block text-xs font-bold bg-gold-pale text-navy border border-gold/60 px-3 py-1 rounded">
+                ${grade.title} • ${subject.title}
+              </span>
+              <h2 class="font-display font-bold text-2xl sm:text-4xl text-navy">
+                ${res.percent >= 80 ? 'أحسنت! إتقان مميز للمهارة' : 'اكتمل التدريب، واصل التقدم'}
+              </h2>
+              <div class="gold-divider" aria-hidden="true">
+                <span class="text-xs text-gold">◆</span>
+              </div>
+              <p class="text-sm font-bold text-navy/80 pt-1">${skill.title}</p>
+            </div>
+
+            <!-- الإحصائيات: النتيجة بصيغة «X من Y» ونسبة الإتقان والنقاط -->
+            <div class="grid grid-cols-3 gap-3">
+              <div class="bg-ivory rounded-lg p-4 border border-gold/75">
+                <span class="text-xs text-navy/70 font-bold block">النتيجة</span>
+                <span class="font-extrabold text-xl sm:text-2xl text-navy">${res.correctCount} من ${res.totalQ}</span>
+              </div>
+              <div class="bg-ivory rounded-lg p-4 border border-gold/75">
+                <span class="text-xs text-navy/70 font-bold block">نسبة الإتقان</span>
+                <span class="font-extrabold text-xl sm:text-2xl ${res.percent >= 80 ? 'text-emerald-700' : 'text-navy'}">${res.percent}%</span>
+              </div>
+              <div class="bg-ivory rounded-lg p-4 border border-gold/75">
+                <span class="text-xs text-navy/70 font-bold block">نقاط التدريب</span>
+                <span dir="ltr" class="inline-block font-extrabold text-xl sm:text-2xl text-gold">+${res.sessionPoints}</span>
+              </div>
+            </div>
+
+            <!-- المستوى الحالي -->
+            <div class="bg-navy text-ivory rounded-lg p-4 border border-gold flex items-center justify-between gap-3 text-right">
+              <div>
+                <div class="font-bold text-sm">المستوى الحالي: <span class="text-gold-bright">${level.icon} ${level.name}</span></div>
+                <div class="text-xs text-ivory/80 mt-0.5">${level.nextText}</div>
+              </div>
+              <div class="text-left shrink-0">
+                <span class="font-extrabold text-lg text-gold-bright">${userState.points}</span>
+                <span class="text-[11px] text-ivory/75 block">إجمالي النقاط</span>
+              </div>
+            </div>
+
+            <!-- أزرار «أعد المحاولة» و«المهارة التالية» -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+              <button onclick="beginSkillQuiz('${skill.id}')"
+                      class="btn-secondary-gold w-full sm:w-auto flex-1 font-extrabold py-3.5 px-5 rounded-lg text-sm flex items-center justify-center gap-2">
+                <span>↻</span>
+                <span>أعد المحاولة</span>
+              </button>
+
+              ${nextSkill
+                ? `<button onclick="beginSkillQuiz('${nextSkill.id}')"
+                           class="btn-primary-gold w-full sm:w-auto flex-1 font-extrabold py-3.5 px-5 rounded-lg text-sm flex items-center justify-center gap-2">
+                     <span>المهارة التالية</span>
+                     <span>←</span>
+                   </button>`
+                : `<button onclick="navigateTo('skills')"
+                           class="btn-primary-gold w-full sm:w-auto flex-1 font-extrabold py-3.5 px-5 rounded-lg text-sm flex items-center justify-center gap-2">
+                     <span>جميع مهارات ${subject.title}</span>
+                     <span>←</span>
+                   </button>`}
+            </div>
+
+          </div>
+        </div>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * 8. لوحة التقدم ونقاط الضعف المقترح مراجعتها (< 80%) وإعادة الضبط
+     * ============================================================================
+     */
+    function openProgressModal() {
+      const modal = document.getElementById('progress-modal');
+      const body = document.getElementById('progress-modal-body');
+      const level = computeLevel(userState.points);
+
+      const allSkills = [];
+      Object.values(PLATFORM_DATA).forEach(grade => {
+        Object.values(grade.subjects).forEach(subj => {
+          subj.skills.forEach(sk => {
+            const st = userState.skills[sk.id] || {
+              bestScore: 0,
+              total: sk.questions.length,
+              percent: 0,
+              stars: 0,
+              attempts: 0
+            };
+            allSkills.push({
+              gradeId: grade.id,
+              gradeTitle: grade.title,
+              subjectId: subj.id,
+              subjectTitle: subj.title,
+              skillId: sk.id,
+              skillTitle: sk.title,
+              bestScore: st.bestScore,
+              total: sk.questions.length,
+              percent: st.percent,
+              stars: st.stars,
+              attempts: st.attempts
+            });
+          });
+        });
+      });
+
+      const weakSkills = allSkills
+        .filter(item => item.percent < 80)
+        .sort((a, b) => (b.attempts > 0 ? 1 : 0) - (a.attempts > 0 ? 1 : 0) || a.percent - b.percent);
+
+      body.innerHTML = `
+        <!-- ملخص سريع -->
+        <div class="grid grid-cols-3 gap-3">
+          <div class="bg-navy text-ivory rounded-lg p-3.5 text-center border border-gold">
+            <span class="text-xs text-ivory/75 block">النقاط</span>
+            <span class="font-extrabold text-xl text-gold-bright">${userState.points}</span>
+          </div>
+          <div class="bg-ivory-card rounded-lg p-3.5 text-center border border-gold/80 shadow-card">
+            <span class="text-xs text-navy/70 block">النجوم</span>
+            <span class="font-extrabold text-xl text-navy">${userState.stars} من ${allSkills.length * 3}</span>
+          </div>
+          <div class="bg-ivory-card rounded-lg p-3.5 text-center border border-gold/80 shadow-card">
+            <span class="text-xs text-navy/70 block">المستوى</span>
+            <span class="font-extrabold text-base text-navy">${level.icon} ${level.name}</span>
+          </div>
+        </div>
+
+        <!-- قسم نقاط الضعف المقترح مراجعتها (< 80%) -->
+        <div class="bg-ivory-card border border-gold rounded-xl p-4 sm:p-5 space-y-3 shadow-card">
+          <div>
+            <h3 class="font-display font-bold text-xl text-navy">نقاط الضعف المقترح مراجعتها</h3>
+            <p class="text-xs text-navy/75">المهارات التي تقل نسبة إتقانها عن 80% مع انتقال مباشر للتدريب</p>
+          </div>
+
+          ${weakSkills.length === 0
+            ? `<div class="bg-emerald-50 text-emerald-900 border border-emerald-600/40 rounded-lg p-3.5 text-sm font-bold text-center">
+                 ✓ ممتاز! جميع المهارات بنسبة إتقان 80% فأكثر.
+               </div>`
+            : `<div class="space-y-2.5 max-h-60 overflow-y-auto pl-1">
+                 ${weakSkills.map(w => `
+                   <div class="bg-ivory rounded-lg p-3 border border-gold/65 flex items-center justify-between gap-3">
+                     <div>
+                       <span class="text-[11px] font-bold text-gold block">${w.gradeTitle} • ${w.subjectTitle}</span>
+                       <span class="font-bold text-sm text-navy">${w.skillTitle}</span>
+                       <span class="text-xs text-navy/75 block mt-0.5">
+                         الإتقان: ${w.bestScore} من ${w.total} (${w.percent}%) • النجوم: ${w.stars} من 3
+                       </span>
+                     </div>
+                     <button onclick="practiceWeakSkill('${w.gradeId}', '${w.subjectId}', '${w.skillId}')"
+                             class="btn-primary-gold shrink-0 font-bold px-3.5 py-2 rounded-lg text-xs">
+                       تدرب الآن ←
+                     </button>
+                   </div>
+                 `).join('')}
+               </div>`}
+        </div>
+
+        <!-- نسبة الإتقان والنجوم لكل مهارة -->
+        <div class="space-y-3">
+          <h3 class="font-display font-bold text-xl text-navy">نسبة الإتقان والنجوم لكل مهارة</h3>
+          <div class="space-y-2">
+            ${allSkills.map(sk => `
+              <div class="bg-ivory-card rounded-lg border border-gold/70 p-3.5 flex flex-wrap items-center justify-between gap-3 shadow-card">
+                <div class="space-y-0.5">
+                  <span class="text-[11px] font-bold text-navy/65">${sk.gradeTitle} — ${sk.subjectTitle}</span>
+                  <div class="font-bold text-sm text-navy">${sk.skillTitle}</div>
+                </div>
+                <div class="flex items-center gap-4 text-xs font-extrabold text-navy">
+                  <span class="text-gold text-sm">${'★'.repeat(sk.stars)}${'☆'.repeat(3 - sk.stars)}</span>
+                  <span class="bg-ivory px-2.5 py-1 rounded border border-gold/50">${sk.bestScore} من ${sk.total} (${sk.percent}%)</span>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <!-- زر إعادة ضبط التقدم المحلي -->
+        <div class="pt-3 border-t border-gold/40 flex items-center justify-between flex-wrap gap-2">
+          <span class="text-xs text-navy/70">البيانات محفوظة محلياً على جهازك فقط.</span>
+          <button onclick="openConfirmResetModal()"
+                  class="btn-secondary-gold text-xs font-extrabold text-red-700 border-red-400 hover:bg-red-50 px-4 py-2 rounded-lg">
+            ↻ إعادة ضبط التقدم المحلي
+          </button>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+    }
+
+    function closeProgressModal() {
+      document.getElementById('progress-modal').classList.add('hidden');
+    }
+
+    function practiceWeakSkill(gradeId, subjectId, skillId) {
+      closeProgressModal();
+      viewState.selectedGrade = gradeId;
+      viewState.selectedSubject = subjectId;
+      beginSkillQuiz(skillId);
+    }
+
+    function openConfirmResetModal() {
+      document.getElementById('confirm-reset-modal').classList.remove('hidden');
+    }
+
+    function closeConfirmResetModal() {
+      document.getElementById('confirm-reset-modal').classList.add('hidden');
+    }
+
+    function confirmResetProgress() {
+      userState = { points: 0, stars: 0, skills: {} };
+      persistState();
+      renderLiveStatsBar(false);
+      closeConfirmResetModal();
+      closeProgressModal();
+      navigateTo('home');
+    }
+
+    document.getElementById('index-modal').addEventListener('click', function (e) {
+      if (e.target === this) closeIndexModal();
+    });
+
+    document.getElementById('progress-modal').addEventListener('click', function (e) {
+      if (e.target === this) closeProgressModal();
+    });
+
+    document.getElementById('confirm-reset-modal').addEventListener('click', function (e) {
+      if (e.target === this) closeConfirmResetModal();
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      loadSavedState();
+      renderScreen();
+    });
+  </script>
+
+
+  <div id="share-panel" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-navy/50 p-4" onclick="if(event.target===this)closeShare()">
+    <div class="w-full max-w-sm bg-ivory-card border border-gold rounded-xl p-5 space-y-3 shadow-card">
+      <h2 class="font-display font-bold text-xl text-navy">مشاركة المنصة</h2>
+      <a id="share-wa" target="_blank" rel="noopener" class="btn-primary-gold block text-center font-bold py-3 rounded-lg">واتساب</a>
+      <a id="share-tg" target="_blank" rel="noopener" class="btn-secondary-gold block text-center font-bold py-3 rounded-lg">تيليجرام</a>
+      <a id="share-x" target="_blank" rel="noopener" class="btn-secondary-gold block text-center font-bold py-3 rounded-lg">X</a>
+      <button type="button" onclick="copyShareLink()" class="btn-secondary-gold w-full font-bold py-3 rounded-lg">نسخ الرابط</button>
+      <p id="share-copied" class="hidden text-center text-sm text-navy">تم نسخ الرابط</p>
+      <button type="button" onclick="closeShare()" class="w-full text-sm text-navy/70 py-2">إغلاق</button>
+    </div>
+  </div>
+  <script>
+    const SHARE_URL = new URL("./", location.href).href;
+    const SHARE_TEXT = "تدريبات نافس – دُرّة السجلات | تدريب تفاعلي مجاني للثالث والسادس الابتدائي والثالث المتوسط";
+    function openShare() {
+      const panel = document.getElementById("share-panel");
+      document.getElementById("share-wa").href = "https://wa.me/?text=" + encodeURIComponent(SHARE_TEXT + "\n" + SHARE_URL);
+      document.getElementById("share-tg").href = "https://t.me/share/url?url=" + encodeURIComponent(SHARE_URL) + "&text=" + encodeURIComponent(SHARE_TEXT);
+      document.getElementById("share-x").href = "https://x.com/intent/tweet?text=" + encodeURIComponent(SHARE_TEXT) + "&url=" + encodeURIComponent(SHARE_URL);
+      panel.classList.remove("hidden");
+    }
+    function closeShare() { document.getElementById("share-panel").classList.add("hidden"); }
+    async function copyShareLink() {
+      try { await navigator.clipboard.writeText(SHARE_URL); } catch (e) { const t = document.createElement("textarea"); t.value = SHARE_URL; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); }
+      const note = document.getElementById("share-copied");
+      note.classList.remove("hidden");
+      setTimeout(() => note.classList.add("hidden"), 1600);
+    }
+  </script>
+
+<script src="./g3v2-data.js"></script>
+<script src="./g3v2-app.js"></script>
+<script src="./g9v2-data.js"></script>
+<script src="./g9v2-app.js"></script>
+<script src="./activation.js?v=3"></script>
+</body></html>
