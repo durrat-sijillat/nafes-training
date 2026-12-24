@@ -1,10 +1,16 @@
 /* Grade 6 v2 — training then test, certificates, progress. Grade 3 and 9 untouched. */
-const ACCESS_MODE = "free";
+const ACCESS_MODE = "subscription";
 const STORE_URL = "https://durrat-sijillat.com";
 const CERT_KEY = "durrah_nafs_certs_v1";
 const G6_SUBJECTS = [G6V2_READING, G6V2_MATH, G6V2_SCIENCE];
 
-function canAccess() { return ACCESS_MODE === "free"; }
+function canAccess(id) {
+  if (window.DurraActivation) return DurraActivation.canAccess(id);
+  return ACCESS_MODE === "free";
+}
+function durraBadge() {
+  return (window.DurraActivation && DurraActivation.badgeText) ? DurraActivation.badgeText() : "تجربة مجانية محدودة";
+}
 
 const g6 = {
   screen: "home",
@@ -77,7 +83,7 @@ function g6Home() {
       <section class="rounded-2xl border-2 border-[#C5A059] bg-[#F3EAD5] p-6">
         <div class="flex flex-wrap gap-2">
           <span class="rounded-full bg-[#14284B] px-3 py-1 text-xs text-[#E5C47B]">الصف السادس الابتدائي • تدريب ثم اختبار لكل مهارة</span>
-          <span class="rounded-full bg-[#C5A059] px-3 py-1 text-xs font-bold text-[#14284B]">مجانية</span>
+          <span class="rounded-full bg-[#C5A059] px-3 py-1 text-xs font-bold text-[#14284B]">${durraBadge()}</span>
         </div>
         <h2 class="mt-3 font-display text-4xl text-[#14284B]">تدريبات نافس</h2>
         <p class="mt-1 font-display text-3xl text-[#C5A059]">جاهزون للمنافسة</p>
@@ -113,7 +119,7 @@ function g6Features() {
     ["📚", "مهارات الفصلين", "الفصل الدراسي الأول والثاني"],
     ["💾", "حفظ التقدم", "تلقائي على جهازك دون تسجيل"],
     ["📊", "لوحة تقدم ونقاط ضعف", "تعرف ما تحتاج مراجعته"],
-    ["🆓", "مجانية", "كل التدريبات متاحة دون اشتراك"],
+    ["🔐", "تجربة مجانية محدودة", "درس واحد من ١٠ أسئلة للمعاينة، ثم الاشتراك لفتح البنك كاملًا"],
   ];
   return `<section><h3 class="font-display text-3xl text-[#14284B]">مميزات المنصة</h3>
     <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">${cards.map(([i,t,d]) => `<article class="rounded-xl border border-[#C5A059]/60 bg-[#FFFDF9] p-4"><div class="mb-2 flex h-10 w-10 items-center justify-center rounded-full border border-[#C5A059] bg-[#14284B] text-lg">${i}</div><h4 class="font-bold text-[#14284B]">${t}</h4><p class="text-xs text-[#14284B]/75">${d}</p></article>`).join("")}</div></section>`;
@@ -173,11 +179,14 @@ function g6SkillRow(skill) {
   const st = g6State(skill.id);
   return `<button type="button" onclick="g6OpenSkill('${skill.id}')" class="flex w-full items-center justify-between rounded-lg border border-[#C5A059]/50 p-3 text-right">
     <span><b>${skill.no}. ${skill.title}</b><br><span class="text-xs">${skill.term} • تدريب ${st.trainDone?'مكتمل':'غير مكتمل'} • اختبار ${st.testBest||0} من 5</span></span>
-    <span>${st.trainDone?'':'🔒'}</span>
+    <span>${(window.DurraActivation && !DurraActivation.isActive()) ? '🔒' : (st.trainDone?'':'')}</span>
   </button>`;
 }
 function g6OpenSkill(id) {
-  if (!canAccess(id)) return;
+  if (!canAccess(id)) {
+    if (window.DurraActivation && DurraActivation.showGate) DurraActivation.showGate("تدريبات الصف السادس ضمن الاشتراك. جرّب الدرس المجاني المحدود أو فعّل الكود.");
+    return;
+  }
   const skill = g6All().find((s) => s.id === id);
   g6Go("skill", { skill, subject: skill.id.startsWith("g6v2_r") ? "reading6" : skill.id.startsWith("g6v2_m") ? "math6" : "science6" });
 }

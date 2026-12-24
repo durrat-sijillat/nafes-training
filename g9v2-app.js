@@ -9,7 +9,14 @@
   var G9_GRADE = "الثالث المتوسط";
   var G9_STORE = (typeof STORE_URL !== "undefined") ? STORE_URL : "https://durrat-sijillat.com";
   var G9_CERT_KEY = (typeof CERT_KEY !== "undefined") ? CERT_KEY : "durrah_nafs_certs_v1";
-  var g9Access = (typeof canAccess === "function") ? canAccess : function () { return true; };
+  function g9Access(id) {
+    if (window.DurraActivation) return DurraActivation.canAccess(id);
+    if (typeof canAccess === "function") return canAccess(id);
+    return false;
+  }
+  function g9Badge() {
+    return (window.DurraActivation && DurraActivation.badgeText) ? DurraActivation.badgeText() : "تجربة مجانية محدودة";
+  }
   var CODE_LETTER = { reading9v2: "R", math9v2: "M", science9v2: "S" };
 
   var g9 = { screen: "home", subject: null, domain: "all", onlyOpen: false, skill: null, mode: "train", index: 0, answers: [], cur: [], locked: false, timeLeft: 360, timer: null, last: null, pendingCert: null };
@@ -76,7 +83,7 @@
     return '<div class="space-y-6" id="g9-home">' +
       '<p class="text-xs text-navy/70"><button type="button" onclick="navigateTo(\'home\')" class="underline">الرئيسية</button> / الثالث المتوسط</p>' +
       '<section class="rounded-2xl border-2 border-[#C5A059] bg-[#F3EAD5] p-6">' +
-        '<div class="flex flex-wrap gap-2"><span class="rounded-full bg-[#14284B] px-3 py-1 text-xs text-[#E5C47B]">الصف الثالث المتوسط • تدريب ثم اختبار لكل مهارة</span><span class="rounded-full bg-[#C5A059] px-3 py-1 text-xs font-bold text-[#14284B]">مجانية</span></div>' +
+        '<div class="flex flex-wrap gap-2"><span class="rounded-full bg-[#14284B] px-3 py-1 text-xs text-[#E5C47B]">الصف الثالث المتوسط • تدريب ثم اختبار لكل مهارة</span><span class="rounded-full bg-[#C5A059] px-3 py-1 text-xs font-bold text-[#14284B]">' + g9Badge() + '</span></div>' +
         '<h2 class="mt-3 font-display text-4xl text-[#14284B]">تدريبات نافس</h2>' +
         '<p class="mt-1 font-display text-3xl text-[#C5A059]">جاهزون للمنافسة</p>' +
         '<p class="mt-2 text-sm text-[#14284B]">المهارات مبنية على مجالات الاختبارات الوطنية للصف الثالث المتوسط – تدريبات استرشادية غير رسمية</p>' +
@@ -139,11 +146,14 @@
     var x = st(s.id);
     return '<button type="button" data-g9-skill="' + s.id + '" onclick="g9OpenSkill(\'' + s.id + '\')" class="flex w-full items-center justify-between rounded-lg border border-[#C5A059]/50 p-3 text-right">' +
       '<span><b>' + s.no + '. ' + s.title + '</b><br><span class="text-xs">تدريب ' + (x.trainDone ? 'مكتمل' : 'غير مكتمل') + ' • اختبار ' + (x.testBest || 0) + ' من 5' + (passed(x) ? ' ✓' : '') + '</span></span>' +
-      '<span>' + (x.trainDone ? (passed(x) ? '🏅' : '') : '🔒') + '</span></button>';
+      '<span>' + (!(window.DurraActivation && DurraActivation.isActive()) ? '🔒' : (x.trainDone ? (passed(x) ? '🏅' : '') : '')) + '</span></button>';
   }
   function openSubject(id) { go("subject", { subject: id, domain: "all", onlyOpen: false }); }
   function openSkill(id) {
-    if (!g9Access(id)) return;
+    if (!g9Access(id)) {
+      if (window.DurraActivation && DurraActivation.showGate) DurraActivation.showGate("تدريبات الصف الثالث المتوسط ضمن الاشتراك. جرّب الدرس المجاني المحدود أو فعّل الكود.");
+      return;
+    }
     var s = allSkills().find(function (k) { return k.id === id; });
     if (!s) return;
     go("skill", { skill: s, subject: s.subjectId });

@@ -41,71 +41,133 @@
     deactivate: function () { localStorage.removeItem("durra_activation"); localStorage.removeItem("durra_school"); },
     setSchool: function (s, p) { jset("durra_school", { school: s, principal: p }); },
     isSchoolCode: isSchool,
-    tierName: tierName
+    tierName: tierName,
+    TRIAL_SKILL: "g3v2_r01",
+    TRIAL_QUESTIONS: 10,
+    isTrialSkill: function (id) { return id === "g3v2_r01"; },
+    canAccess: function (id) {
+      if (this.isActive()) return true;
+      return this.isTrialSkill(id);
+    },
+    badgeText: function () { return this.isActive() ? "اشتراك مفعّل" : "تجربة مجانية محدودة"; },
+    startTrial: function () {
+      if (typeof enterG3 === "function") enterG3();
+      setTimeout(function () {
+        if (typeof g3OpenSkill === "function") g3OpenSkill("g3v2_r01");
+      }, 40);
+    },
+    ctaHTML: function () {
+      var active = this.isActive();
+      var info = this.getInfo();
+      var status = active
+        ? ('<p class="text-sm font-bold text-emerald-800">✓ اشتراكك مفعّل (' + (info && info.tier ? info.tier : "مشترك") + ')</p>')
+        : '<p class="text-sm text-[#14284B]">جرّب درسًا واحدًا من ١٠ أسئلة، ثم فعّل الاشتراك لفتح بنك التدريب كاملًا والاختبارات والشهادات.</p>';
+      return '<section id="durra-sub-cta" class="rounded-2xl border-2 border-[#C5A059] bg-[#FFFDF9] p-5 shadow-card space-y-4">' +
+        '<div class="flex flex-wrap items-center justify-between gap-2">' +
+          '<div><p class="text-xs font-bold text-[#C5A059]">دُرّة السجلات</p>' +
+          '<h2 class="font-display text-2xl sm:text-3xl text-[#14284B]">اشتراك منصة تدريبات نافس</h2></div>' +
+          '<span class="rounded-full bg-[#14284B] px-3 py-1 text-xs font-bold text-[#E5C47B]">' + this.badgeText() + '</span>' +
+        '</div>' + status +
+        '<div class="grid gap-3 sm:grid-cols-2">' +
+          '<a href="https://durrat-sijillat.com/p268195677" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-[#C5A059] px-4 py-3 text-center font-extrabold text-[#14284B]">الاشتراك الشهري ↗</a>' +
+          '<a href="https://durrat-sijillat.com/p1856647092" target="_blank" rel="noopener noreferrer" class="rounded-xl border-2 border-[#C5A059] bg-[#14284B] px-4 py-3 text-center font-extrabold text-[#E5C47B]">الاشتراك السنوي ↗</a>' +
+        '</div>' +
+        '<div class="flex flex-wrap gap-2">' +
+          (active ? '' : '<button type="button" onclick="DurraActivation.startTrial()" class="rounded-lg border border-[#C5A059] bg-white px-4 py-2 text-sm font-bold text-[#14284B]">ابدأ التجربة المجانية المحدودة</button>') +
+          '<button type="button" onclick="DurraActivation.showModal(function(){location.reload()})" class="rounded-lg bg-[#14284B] px-4 py-2 text-sm font-bold text-[#E5C47B]">إدخال كود التفعيل</button>' +
+          '<a href="https://wa.me/966566498424" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-[#C5A059] px-4 py-2 text-sm font-bold text-[#14284B]">واتساب الدعم والتفعيل</a>' +
+          '<a href="mailto:durrat.stores@gmail.com" class="rounded-lg border border-[#C5A059] px-4 py-2 text-sm font-bold text-[#14284B]">durrat.stores@gmail.com</a>' +
+        '</div></section>';
+    }
   };
 
-  /* نافذة التفعيل */
+
+  var LINKS = {
+    monthly: "https://durrat-sijillat.com/p268195677",
+    yearly: "https://durrat-sijillat.com/p1856647092",
+    wa: "https://wa.me/966566498424",
+    email: "durrat.stores@gmail.com"
+  };
+
+  function ctaButtons() {
+    return '<div class="grid gap-2 sm:grid-cols-2">' +
+      '<a href="' + LINKS.monthly + '" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-[#C5A059] px-3 py-2 text-center text-sm font-extrabold text-[#14284B]">الاشتراك الشهري</a>' +
+      '<a href="' + LINKS.yearly + '" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-[#C5A059] px-3 py-2 text-center text-sm font-extrabold text-[#E5C47B]">الاشتراك السنوي</a>' +
+      '</div>' +
+      '<div class="mt-2 flex flex-wrap gap-2 text-xs">' +
+      '<a href="' + LINKS.wa + '" target="_blank" rel="noopener noreferrer" class="underline text-[#E5C47B]">واتساب الدعم والتفعيل</a>' +
+      '<a href="mailto:' + LINKS.email + '" class="underline text-[#E5C47B]">' + LINKS.email + '</a>' +
+      '</div>';
+  }
+
   function showModal(cb) {
     var m = document.getElementById("durraActModal");
     if (!m) {
       m = document.createElement("div");
       m.id = "durraActModal";
-      m.className = "fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4";
-      m.innerHTML = '<div class="bg-[#0f223d] border-2 border-[#d4af37] rounded-2xl p-6 max-w-md w-full text-white" dir="rtl">' +
-        '<h3 class="text-xl font-bold text-[#d4af37] mb-4">فعّل اشتراكك في المنصة</h3>' +
-        '<input id="durraActInput" type="text" placeholder="DUR-XX-XXXX" class="w-full p-3 rounded-lg text-black text-center uppercase" style="direction:ltr" maxlength="20">' +
-        '<p id="durraActErr" class="text-red-400 text-sm mt-2 hidden"></p>' +
+      m.className = "fixed inset-0 z-[70] flex items-center justify-center bg-black/60 p-4";
+      m.innerHTML = '<div class="bg-[#14284B] border-2 border-[#C5A059] rounded-2xl p-5 sm:p-6 max-w-md w-full text-white max-h-[92vh] overflow-y-auto" dir="rtl">' +
+        '<h3 class="text-xl font-bold text-[#E5C47B] mb-2">فعّل اشتراكك في المنصة</h3>' +
+        '<p class="text-sm text-white/80 mb-4">أدخل كود التفعيل الذي يصلك بعد الاشتراك. التجربة المجانية المحدودة تتيح درسًا واحدًا من ١٠ أسئلة فقط.</p>' +
+        '<input id="durraActInput" type="text" placeholder="DUR-XX-XXXX" class="w-full p-3 rounded-lg text-black text-center uppercase" style="direction:ltr" maxlength="20" autocomplete="off">' +
+        '<p id="durraActErr" class="text-red-300 text-sm mt-2 hidden"></p>' +
+        '<p id="durraActOk" class="text-emerald-300 text-sm mt-2 hidden"></p>' +
         '<div class="flex gap-2 mt-4">' +
-          '<button id="durraActBtn" class="flex-1 bg-[#d4af37] text-[#0f223d] font-bold py-2 rounded-lg">تفعيل</button>' +
-          '<button id="durraActClose" class="px-4 py-2 border border-[#d4af37] rounded-lg">إغلاق</button>' +
+          '<button id="durraActBtn" class="flex-1 bg-[#C5A059] text-[#14284B] font-bold py-2 rounded-lg">تفعيل</button>' +
+          '<button id="durraActClose" class="px-4 py-2 border border-[#C5A059] rounded-lg">إغلاق</button>' +
         '</div>' +
-        '<div class="mt-4 border-t border-[#d4af37]/30 pt-4">' +
-        '<p class="text-sm text-[#d4af37] font-bold mb-2">احصل على كود التفعيل:</p>' +
-        '<div class="space-y-2 text-xs">' +
-        '<p class="text-white/80 font-bold">باقة الطالب وولي الأمر:</p>' +
-        '<div class="flex flex-wrap gap-1">' +
-        '<a href="https://durrat-sijillat.com/p268195677" target="_blank" rel="noopener" class="bg-[#d4af37] text-[#0f223d] px-2 py-1 rounded font-bold">شهري 29 ر.س</a>' +
-        '<a href="https://durrat-sijillat.com/p807401890" target="_blank" rel="noopener" class="bg-[#d4af37] text-[#0f223d] px-2 py-1 rounded font-bold">فصلي 69 ر.س ★</a>' +
-        '<a href="https://durrat-sijillat.com/p1856647092" target="_blank" rel="noopener" class="bg-[#d4af37] text-[#0f223d] px-2 py-1 rounded font-bold">سنوي 119 ر.س</a>' +
-        '</div>' +
-        '<p class="text-white/80 font-bold mt-2">باقة المعلم:</p>' +
-        '<div class="flex flex-wrap gap-1">' +
-        '<a href="https://durrat-sijillat.com/p1088983992" target="_blank" rel="noopener" class="bg-[#d4af37] text-[#0f223d] px-2 py-1 rounded font-bold">فصلي 99 ر.س</a>' +
-        '<a href="https://durrat-sijillat.com/p1320978642" target="_blank" rel="noopener" class="bg-[#d4af37] text-[#0f223d] px-2 py-1 rounded font-bold">سنوي 169 ر.س</a>' +
-        '</div>' +
-        '<p class="text-white/80 font-bold mt-2">باقة المدرسة الكاملة:</p>' +
-        '<div class="flex flex-wrap gap-1">' +
-        '<a href="https://durrat-sijillat.com/p1892076853" target="_blank" rel="noopener" class="bg-[#d4af37] text-[#0f223d] px-2 py-1 rounded font-bold">فصلي 299 ر.س</a>' +
-        '<a href="https://durrat-sijillat.com/p1260073273" target="_blank" rel="noopener" class="bg-[#d4af37] text-[#0f223d] px-2 py-1 rounded font-bold">سنوي 499 ر.س</a>' +
-        '</div></div></div>' +
-      '</div>';
+        '<div class="mt-4 border-t border-[#C5A059]/30 pt-4 space-y-2">' +
+        '<p class="text-sm text-[#E5C47B] font-bold">اشترك ليصلك كود التفعيل:</p>' +
+        ctaButtons() +
+        '</div></div>';
       document.body.appendChild(m);
+      m.addEventListener("click", function (e) { if (e.target === m) m.classList.add("hidden"); });
       m.querySelector("#durraActClose").onclick = function () { m.classList.add("hidden"); };
       m.querySelector("#durraActBtn").onclick = function () {
         var code = m.querySelector("#durraActInput").value;
         var res = window.DurraActivation.activate(code);
-        if (!res.ok) { m.querySelector("#durraActErr").textContent = res.msg; m.querySelector("#durraActErr").classList.remove("hidden"); return; }
-        m.classList.add("hidden");
-        if (res.school) showSchoolModal(cb);
-        else { alert("تم التفعيل بنجاح ✓"); if (cb) cb(); }
+        var err = m.querySelector("#durraActErr");
+        var ok = m.querySelector("#durraActOk");
+        if (!res.ok) { err.textContent = res.msg; err.classList.remove("hidden"); ok.classList.add("hidden"); return; }
+        err.classList.add("hidden");
+        ok.textContent = "تم التفعيل بنجاح ✓";
+        ok.classList.remove("hidden");
+        setTimeout(function () {
+          m.classList.add("hidden");
+          if (res.school) showSchoolModal(cb);
+          else if (cb) cb();
+          else location.reload();
+        }, 400);
       };
+      m.querySelector("#durraActInput").addEventListener("keydown", function (e) {
+        if (e.key === "Enter") m.querySelector("#durraActBtn").click();
+      });
     }
     m.classList.remove("hidden");
     m.querySelector("#durraActInput").value = "";
     m.querySelector("#durraActErr").classList.add("hidden");
+    m.querySelector("#durraActOk").classList.add("hidden");
+    setTimeout(function () { m.querySelector("#durraActInput").focus(); }, 50);
   }
+
+  function showGate(reason) {
+    showModal(function () { location.reload(); });
+    var err = document.getElementById("durraActErr");
+    if (err && reason) { err.textContent = reason; err.classList.remove("hidden"); }
+  }
+
   function showSchoolModal(cb) {
     var m = document.getElementById("durraSchModal");
     if (!m) {
       m = document.createElement("div");
       m.id = "durraSchModal";
-      m.className = "fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4";
-      m.innerHTML = '<div class="bg-[#0f223d] border-2 border-[#d4af37] rounded-2xl p-6 max-w-md w-full text-white" dir="rtl">' +
-        '<h3 class="text-xl font-bold text-[#d4af37] mb-4">بيانات المدرسة</h3>' +
+      m.className = "fixed inset-0 z-[70] flex items-center justify-center bg-black/60 p-4";
+      m.innerHTML = '<div class="bg-[#14284B] border-2 border-[#C5A059] rounded-2xl p-6 max-w-md w-full text-white" dir="rtl">' +
+        '<h3 class="text-xl font-bold text-[#E5C47B] mb-4">بيانات المدرسة</h3>' +
         '<input id="durraSchName" type="text" placeholder="اسم المدرسة" class="w-full p-3 rounded-lg text-black mb-2">' +
         '<input id="durraSchPrin" type="text" placeholder="اسم مدير المدرسة" class="w-full p-3 rounded-lg text-black mb-2">' +
-        '<p id="durraSchErr" class="text-red-400 text-sm hidden">الحقلان إلزاميان</p>' +
-        '<button id="durraSchSave" class="w-full bg-[#d4af37] text-[#0f223d] font-bold py-2 rounded-lg mt-2">حفظ</button>' +
+        '<p id="durraSchErr" class="text-red-300 text-sm hidden">الحقلان إلزاميان</p>' +
+        '<button id="durraSchSave" class="w-full bg-[#C5A059] text-[#14284B] font-bold py-2 rounded-lg mt-2">حفظ</button>' +
       '</div>';
       document.body.appendChild(m);
       m.querySelector("#durraSchSave").onclick = function () {
@@ -114,15 +176,15 @@
         if (!s || !p) { m.querySelector("#durraSchErr").classList.remove("hidden"); return; }
         window.DurraActivation.setSchool(s, p);
         m.classList.add("hidden");
-        alert("تم الحفظ ✓");
-        if (cb) cb();
+        if (cb) cb(); else location.reload();
       };
     }
     m.classList.remove("hidden");
   }
-  window.DurraActivation.showModal = showModal;
 
-  /* معالجة رابط المدرسة */
+  window.DurraActivation.showModal = showModal;
+  window.DurraActivation.showGate = showGate;
+
   (function () {
     var params = new URLSearchParams(location.search);
     var code = params.get("code");
@@ -134,69 +196,147 @@
       history.replaceState({}, "", location.pathname);
     }
   })();
-})();
 
+  function wrap(name, guard) {
+    var orig = window[name];
+    if (typeof orig !== "function" || orig.__durraWrapped) return;
+    var wrapped = function () {
+      if (!guard.apply(this, arguments)) return;
+      return orig.apply(this, arguments);
+    };
+    wrapped.__durraWrapped = true;
+    window[name] = wrapped;
+  }
 
-/* تكامل محسّن */
-function initActivation() {
-  var DA = window.DurraActivation;
-  if (!DA) return;
+  function injectCta() {
+    var box = document.getElementById("app-container");
+    if (!box || document.getElementById("durra-sub-cta")) return;
+    var html = box.innerHTML || "";
+    var isHome = html.indexOf("المرحلة الابتدائية") >= 0 || html.indexOf("جاهزون للمنافسة") >= 0;
+    if (!isHome) return;
+    box.insertAdjacentHTML("afterbegin", window.DurraActivation.ctaHTML());
+  }
 
-  /* شريط التفعيل الثابت */
+  function refreshBanner() {
+    var banner = document.getElementById("durraBanner");
+    if (!banner) return;
+    var DA = window.DurraActivation;
+    if (DA.isActive()) {
+      var info = DA.getInfo();
+      var school = DA.getSchool();
+      var exp = new Date(info.expiresAt).toLocaleDateString("ar-SA");
+      var schoolText = (info.code === "LULU-1448" && school) ? " — " + school.school : "";
+      banner.style.background = "#166534";
+      banner.innerHTML = '✓ مفعّل (' + info.tier + ')' + schoolText + ' — ينتهي: ' + exp +
+        ' <button type="button" onclick="DurraActivation.showModal(function(){location.reload()})" class="mr-3 rounded-md bg-[#C5A059] px-3 py-1 text-xs font-bold text-[#14284B]">تغيير الكود</button>';
+    } else {
+      banner.style.background = "#14284B";
+      banner.innerHTML = '🔒 المحتوى الكامل للمشتركين — <b>تجربة مجانية محدودة</b>: درس واحد من ١٠ أسئلة. ' +
+        '<button type="button" onclick="DurraActivation.startTrial()" class="mr-2 rounded-md border border-[#C5A059] px-3 py-1 text-xs font-bold text-[#E5C47B]">ابدأ التجربة</button>' +
+        '<button type="button" onclick="DurraActivation.showModal(function(){location.reload()})" class="mr-2 rounded-md bg-[#C5A059] px-3 py-1 text-xs font-bold text-[#14284B]">إدخال كود التفعيل</button>' +
+        '<a href="' + LINKS.monthly + '" target="_blank" rel="noopener noreferrer" class="mx-2 text-xs font-bold text-[#E5C47B] underline">الشهري</a>' +
+        '<span class="text-[#E5C47B]">·</span>' +
+        '<a href="' + LINKS.yearly + '" target="_blank" rel="noopener noreferrer" class="mx-2 text-xs font-bold text-[#E5C47B] underline">السنوي</a>';
+    }
+  }
+
   function addBanner() {
-    if (document.getElementById("durraBanner")) return;
+    if (document.getElementById("durraBanner")) { refreshBanner(); return; }
     var header = document.querySelector("header");
     var banner = document.createElement("div");
     banner.id = "durraBanner";
-    banner.style.cssText = "position:sticky;top:0;z-index:30;padding:10px 16px;text-align:center;font-size:14px;";
-    function update() {
-      if (DA.isActive()) {
-        var info = DA.getInfo();
-        var school = DA.getSchool();
-        var exp = new Date(info.expiresAt).toLocaleDateString("ar-SA");
-        var schoolText = (info.code === "LULU-1448" && school) ? " — " + school.school : "";
-        banner.style.background = "#166534";
-        banner.style.color = "#fff";
-        banner.style.borderBottom = "2px solid #d4af37";
-        banner.innerHTML = '✓ مفعّل (' + info.tier + ')' + schoolText + ' — ينتهي: ' + exp + ' <button onclick="DurraActivation.showModal(function(){location.reload()})" style="margin-right:12px;background:#d4af37;color:#0f223d;border:none;padding:4px 12px;border-radius:6px;font-weight:bold;cursor:pointer;">تغيير الكود</button>';
-      } else {
-        banner.style.background = "#0f223d";
-        banner.style.color = "#fff";
-        banner.style.borderBottom = "2px solid #d4af37";
-        banner.innerHTML = '🔒 المنصة مخصصة للمشتركين — أدخل كود التفعيل لفتح جميع الصفوف والتدريبات والشهادات <button onclick="DurraActivation.showModal(function(){location.reload()})" style="margin-right:12px;background:#d4af37;color:#0f223d;border:none;padding:6px 16px;border-radius:6px;font-weight:bold;cursor:pointer;">إدخال كود التفعيل</button>';
-      }
-    }
-    update();
-    if (header && header.nextSibling) header.parentNode.insertBefore(banner, header.nextSibling);
+    banner.style.cssText = "padding:10px 16px;text-align:center;font-size:13px;color:#fff;border-bottom:2px solid #C5A059;";
+    if (header && header.parentNode) header.parentNode.insertBefore(banner, header.nextSibling);
     else document.body.insertBefore(banner, document.body.firstChild);
-  }
-  setTimeout(addBanner, 300);
-
-  /* تجاوز canAccess */
-  window.canAccess = function (id) {
-    if (DA.isActive()) return true;
-    return false;
-  };
-
-  /* قفل startQuiz في central-exams */
-  var _startQuiz = window.startQuiz;
-  if (typeof _startQuiz === "function") {
-    window.startQuiz = function (unitId, mode) {
-      if (!DA.isActive()) { DA.showModal(function () { location.reload(); }); return; }
-      return _startQuiz.apply(this, arguments);
-    };
+    refreshBanner();
   }
 
-  /* قفل دوال النافس */
-  ["g3OpenSkill", "g6OpenSkill", "g9OpenSkill", "g3Begin", "g6Begin", "g9Begin", "g3Issue", "g6Issue", "g9Issue", "g6Pdf"].forEach(function (fn) {
-    var orig = window[fn];
-    if (typeof orig === "function") {
-      window[fn] = function () {
-        if (!DA.isActive()) { DA.showModal(function () { location.reload(); }); return; }
-        return orig.apply(this, arguments);
+  function addHeaderActivate() {
+    if (document.getElementById("durraHeaderAct")) return;
+    var host = document.querySelector("header .flex.flex-wrap.items-center.gap-2") || document.querySelector("header .flex.items-center.gap-2");
+    if (!host) return;
+    host.classList.add("flex-wrap");
+    var btn = document.createElement("button");
+    btn.id = "durraHeaderAct";
+    btn.type = "button";
+    btn.className = "text-xs sm:text-sm font-bold text-navy bg-gold hover:bg-gold-bright border border-gold rounded-lg px-3 py-2 transition";
+    btn.textContent = "تفعيل الاشتراك";
+    btn.onclick = function () { window.DurraActivation.showModal(function () { location.reload(); }); };
+    host.insertBefore(btn, host.firstChild);
+  }
+
+  function initActivation() {
+    var DA = window.DurraActivation;
+    if (!DA) return;
+    addBanner();
+    addHeaderActivate();
+
+    window.canAccess = function (id) { return DA.canAccess(id); };
+
+    wrap("g3OpenSkill", function (id) {
+      if (DA.canAccess(id)) return true;
+      showGate("هذه المهارة ضمن بنك التدريب الكامل. فعّل الاشتراك للمتابعة.");
+      return false;
+    });
+    wrap("g6OpenSkill", function (id) {
+      if (DA.isActive()) return true;
+      showGate("تدريبات الصف السادس ضمن الاشتراك. جرّب الدرس المجاني المحدود أو فعّل الكود.");
+      return false;
+    });
+    wrap("g9OpenSkill", function (id) {
+      if (DA.isActive()) return true;
+      showGate("تدريبات الصف الثالث المتوسط ضمن الاشتراك. جرّب الدرس المجاني المحدود أو فعّل الكود.");
+      return false;
+    });
+    wrap("g3Begin", function (mode) {
+      var skill = window.g3 && g3.skill;
+      if (DA.isActive()) return true;
+      if (mode === "train" && skill && DA.isTrialSkill(skill.id)) return true;
+      showGate(mode === "test" ? "الاختبارات الكاملة متاحة للمشتركين فقط." : "هذا التدريب ضمن الاشتراك.");
+      return false;
+    });
+    wrap("g6Begin", function () {
+      if (DA.isActive()) return true;
+      showGate("تدريبات واختبارات الصف السادس متاحة للمشتركين.");
+      return false;
+    });
+    wrap("g9Begin", function () {
+      if (DA.isActive()) return true;
+      showGate("تدريبات واختبارات الصف الثالث المتوسط متاحة للمشتركين.");
+      return false;
+    });
+    wrap("beginSkillQuiz", function () {
+      if (DA.isActive()) return true;
+      showGate("هذا التدريب ضمن بنك الأسئلة الكامل. فعّل الاشتراك للمتابعة.");
+      return false;
+    });
+    ["g3Issue", "g6Issue", "g9Issue", "g3MakeCert", "g9MakeCert", "g6Pdf"].forEach(function (fn) {
+      wrap(fn, function () {
+        if (DA.isActive()) return true;
+        showGate("إصدار الشهادات متاح للمشتركين بعد إكمال التدريب.");
+        return false;
+      });
+    });
+
+    ["renderScreen", "g3Render", "renderG6", "g9Render", "navigateTo", "selectGradeCard", "enterG3", "enterG6", "enterG9", "g3Go", "g6Go", "g9Go"].forEach(function (fn) {
+      var orig = window[fn];
+      if (typeof orig !== "function" || orig.__durraCta) return;
+      var wrapped = function () {
+        var r = orig.apply(this, arguments);
+        injectCta();
+        refreshBanner();
+        return r;
       };
+      wrapped.__durraCta = true;
+      window[fn] = wrapped;
+    });
+    var box = document.getElementById("app-container");
+    if (box && window.MutationObserver) {
+      new MutationObserver(function () { injectCta(); }).observe(box, { childList: true });
     }
-  });
-}
-if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initActivation);
-else initActivation();
+    injectCta();
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initActivation);
+  else initActivation();
+})();
