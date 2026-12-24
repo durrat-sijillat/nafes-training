@@ -76,7 +76,7 @@
     return '<div class="space-y-6" id="g9-home">' +
       '<p class="text-xs text-navy/70"><button type="button" onclick="navigateTo(\'home\')" class="underline">الرئيسية</button> / الثالث المتوسط</p>' +
       '<section class="rounded-2xl border-2 border-[#C5A059] bg-[#F3EAD5] p-6">' +
-        '<div class="flex flex-wrap gap-2"><span class="rounded-full bg-[#14284B] px-3 py-1 text-xs text-[#E5C47B]">الصف الثالث المتوسط • تدريب ثم اختبار لكل مهارة</span><span class="rounded-full bg-[#C5A059] px-3 py-1 text-xs font-bold text-[#14284B]">مجانية</span></div>' +
+        '<div class="flex flex-wrap gap-2"><span class="rounded-full bg-[#14284B] px-3 py-1 text-xs text-[#E5C47B]">الصف الثالث المتوسط • تدريب ثم اختبار لكل مهارة</span><span class="rounded-full bg-[#C5A059] px-3 py-1 text-xs font-bold text-[#14284B]">باشتراك</span></div>' +
         '<h2 class="mt-3 font-display text-4xl text-[#14284B]">تدريبات نافس</h2>' +
         '<p class="mt-1 font-display text-3xl text-[#C5A059]">جاهزون للمنافسة</p>' +
         '<p class="mt-2 text-sm text-[#14284B]">المهارات مبنية على مجالات الاختبارات الوطنية للصف الثالث المتوسط – تدريبات استرشادية غير رسمية</p>' +
@@ -143,7 +143,13 @@
   }
   function openSubject(id) { go("subject", { subject: id, domain: "all", onlyOpen: false }); }
   function openSkill(id) {
-    if (!g9Access(id)) return;
+    var allowed = (typeof canAccess === "function") ? canAccess(id) : g9Access(id);
+    if (!allowed) {
+      if (window.DurraActivation && typeof DurraActivation.showModal === "function") {
+        DurraActivation.showModal(function () { location.reload(); }, "تدريبات الصف الثالث المتوسط ضمن الاشتراك. يمكنك أولاً تجربة مهارة القراءة المحدودة من الصف الثالث.");
+      }
+      return;
+    }
     var s = allSkills().find(function (k) { return k.id === id; });
     if (!s) return;
     go("skill", { skill: s, subject: s.subjectId });
