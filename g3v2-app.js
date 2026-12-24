@@ -7,7 +7,14 @@
   var G3_GRADE = "الثالث الابتدائي";
   var G3_STORE = (typeof STORE_URL !== "undefined") ? STORE_URL : "https://durrat-sijillat.com";
   var G3_CERT_KEY = (typeof CERT_KEY !== "undefined") ? CERT_KEY : "durrah_nafs_certs_v1";
-  var g3Access = (typeof canAccess === "function") ? canAccess : function () { return true; };
+  function g3Access(id) {
+    if (window.DurraActivation) return DurraActivation.canAccess(id);
+    if (typeof canAccess === "function") return canAccess(id);
+    return false;
+  }
+  function g3Badge() {
+    return (window.DurraActivation && DurraActivation.badgeText) ? DurraActivation.badgeText() : "تجربة مجانية محدودة";
+  }
 
   var g3 = { screen: "home", subject: null, domain: "all", term: "all", onlyOpen: false, skill: null, mode: "train", index: 0, answers: [], locked: false, timeLeft: 360, timer: null, last: null, pendingCert: null };
   window.g3 = g3;
@@ -63,7 +70,7 @@
     return '<div class="space-y-6">' +
       '<p class="text-xs text-navy/70"><button type="button" onclick="navigateTo(\'home\')" class="underline">الرئيسية</button> / الثالث الابتدائي</p>' +
       '<section class="rounded-2xl border-2 border-[#C5A059] bg-[#F3EAD5] p-6">' +
-        '<div class="flex flex-wrap gap-2"><span class="rounded-full bg-[#14284B] px-3 py-1 text-xs text-[#E5C47B]">الصف الثالث الابتدائي • تدريب ثم اختبار لكل مهارة</span><span class="rounded-full bg-[#C5A059] px-3 py-1 text-xs font-bold text-[#14284B]">مجانية</span></div>' +
+        '<div class="flex flex-wrap gap-2"><span class="rounded-full bg-[#14284B] px-3 py-1 text-xs text-[#E5C47B]">الصف الثالث الابتدائي • تدريب ثم اختبار لكل مهارة</span><span class="rounded-full bg-[#C5A059] px-3 py-1 text-xs font-bold text-[#14284B]">' + g3Badge() + '</span></div>' +
         '<h2 class="mt-3 font-display text-4xl text-[#14284B]">تدريبات نافس</h2>' +
         '<p class="mt-1 font-display text-3xl text-[#C5A059]">جاهزون للمنافسة</p>' +
         '<p class="mt-2 text-sm text-[#14284B]">المهارات مبنية على وثيقة نواتج التعلم للاختبارات الوطنية – تدريبات استرشادية غير رسمية</p>' +
@@ -144,12 +151,15 @@
   function row(s) {
     var x = st(s.id);
     return '<button type="button" data-g3-skill="' + s.id + '" onclick="g3OpenSkill(\'' + s.id + '\')" class="flex w-full items-center justify-between rounded-lg border border-[#C5A059]/50 p-3 text-right">' +
-      '<span><b>' + s.no + '. ' + s.title + '</b><br><span class="text-xs">' + s.term + ' • تدريب ' + (x.trainDone ? 'مكتمل' : 'غير مكتمل') + ' • اختبار ' + (x.testBest || 0) + ' من 5' + (passed(x) ? ' ✓' : '') + '</span></span>' +
-      '<span>' + (x.trainDone ? (passed(x) ? '🏅' : '') : '🔒') + '</span></button>';
+      '<span><b>' + s.no + '. ' + s.title + '</b><br><span class="text-xs">' + s.term + ' • تدريب ' + (x.trainDone ? 'مكتمل' : 'غير مكتمل') + ' • اختبار ' + (x.testBest || 0) + ' من 5' + (passed(x) ? ' ✓' : '') + (s.id === 'g3v2_r01' && !(window.DurraActivation && DurraActivation.isActive()) ? ' • تجربة مجانية محدودة' : '') + '</span></span>' +
+      '<span>' + (!(window.DurraActivation && DurraActivation.canAccess(s.id)) ? '🔒' : (x.trainDone ? (passed(x) ? '🏅' : '') : '')) + '</span></button>';
   }
   function openSubject(id) { go("subject", { subject: id, domain: "all", term: "all", onlyOpen: false }); }
   function openSkill(id) {
-    if (!g3Access(id)) return;
+    if (!g3Access(id)) {
+      if (window.DurraActivation && DurraActivation.showGate) DurraActivation.showGate("هذه المهارة ضمن بنك التدريب الكامل. فعّل الاشتراك للمتابعة.");
+      return;
+    }
     var s = allSkills().find(function (k) { return k.id === id; });
     go("skill", { skill: s, subject: s.subjectId });
   }
@@ -162,7 +172,7 @@
       '<p class="text-sm">أفضل نتيجة تدريب: ' + (x.trainBest || 0) + ' من 10 • أفضل نتيجة اختبار: ' + (x.testBest || 0) + ' من 5</p>' +
       '<div class="grid gap-4 md:grid-cols-2">' +
         '<article class="rounded-2xl border border-[#C5A059] bg-white p-5"><h3 class="font-display text-2xl">قسم التدريب – 10 أسئلة</h3><p class="text-sm">تصحيح فوري وشرح بعد كل إجابة.</p><button type="button" id="g3-start-train" onclick="g3Begin(\'train\')" class="mt-3 rounded-lg bg-[#14284B] px-4 py-2 font-bold text-[#E5C47B]">ابدأ التدريب</button></article>' +
-        '<article class="rounded-2xl border border-[#C5A059] bg-white p-5"><h3 class="font-display text-2xl">قسم الاختبار – 5 أسئلة</h3><p class="text-sm">' + (x.trainDone ? 'مؤقت 6 دقائق، والدرجة والشروح بعد التسليم.' : '🔒 أكمل التدريب أولاً لفتح الاختبار') + '</p><button type="button" id="g3-start-test" ' + (x.trainDone ? '' : 'disabled') + ' onclick="g3Begin(\'test\')" class="mt-3 rounded-lg bg-[#C5A059] px-4 py-2 font-bold text-[#14284B] disabled:opacity-50">ابدأ الاختبار</button></article>' +
+        '<article class="rounded-2xl border border-[#C5A059] bg-white p-5"><h3 class="font-display text-2xl">قسم الاختبار – 5 أسئلة</h3><p class="text-sm">' + (!(window.DurraActivation && DurraActivation.isActive()) ? '🔒 الاختبار الكامل متاح للمشتركين بعد التجربة المحدودة.' : (x.trainDone ? 'مؤقت 6 دقائق، والدرجة والشروح بعد التسليم.' : '🔒 أكمل التدريب أولاً لفتح الاختبار')) + '</p><button type="button" id="g3-start-test" ' + ((window.DurraActivation && DurraActivation.isActive() && x.trainDone) ? '' : 'disabled') + ' onclick="g3Begin(\'test\')" class="mt-3 rounded-lg bg-[#C5A059] px-4 py-2 font-bold text-[#14284B] disabled:opacity-50">ابدأ الاختبار</button></article>' +
       '</div></div>';
   }
   function begin(mode) {
